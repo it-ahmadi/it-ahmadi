@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360px" height="120px" viewBox="0 0 360 120" font-family="Consolas, monospace">
+<style>
+  @keyframes slide {
+    0%   { transform: translateX(0px); }
+    50%  { transform: translateX(220px); }
+    100% { transform: translateX(0px); }
+  }
+  @keyframes blink {
+    0%, 45%   { opacity: 1; }
+    50%, 95%  { opacity: 0; }
+    100%      { opacity: 1; }
+  }
+  #mover { animation: slide 2s linear infinite; }
+  #blink { animation: blink 1s steps(1, end) infinite; }
+</style>
+<rect x="0" y="0" width="360" height="120" fill="#161b22" rx="12"/>
+<text x="16" y="28" fill="#c9d1d9" font-size="13">GitHub SVG CSS animation test</text>
+<g id="mover">
+  <rect x="16" y="44" width="40" height="24" fill="#3fb950" rx="4"/>
+</g>
+<text id="blink" x="16" y="100" fill="#e3b341" font-size="14">ASCII BLINK TEST</text>
+</svg>
