@@ -82,7 +82,7 @@ text, tspan {white-space: pre;}
   <tspan x="380" y="25" fill="#79c0ff" font-weight="bold">it-ahmadi</tspan><tspan fill="#2d333b"> ———————————————————</tspan>
   <tspan x="380" y="45" fill="#8b949e">· </tspan><tspan fill="#e3b341">Role</tspan><tspan fill="#8b949e">: ........... </tspan><tspan fill="#a5d6ff">Software Engineer, Team Lead</tspan>
   <tspan x="380" y="65" fill="#8b949e">· </tspan><tspan fill="#e3b341">Domains</tspan><tspan fill="#8b949e">: ........ </tspan><tspan fill="#a5d6ff">Mobile, AI, Backend</tspan>
-  <tspan x="380" y="85" fill="#8b949e">· </tspan><tspan fill="#e3b341">Exp</tspan><tspan fill="#8b949e">: ............ </tspan><tspan fill="#a5d6ff">+7 years</tspan>
+  <tspan x="380" y="85" fill="#8b949e">· </tspan><tspan fill="#e3b341">Exp</tspan><tspan fill="#8b949e">: ............ </tspan><tspan id="exp-timer" fill="#a5d6ff">+9y 8m 14d</tspan>
 
   <!-- Tech Stack -->
   <tspan x="380" y="118" fill="#56d364" font-weight="bold">- Tech Stack</tspan><tspan fill="#2d333b"> ———————————————</tspan>
@@ -118,4 +118,34 @@ text, tspan {white-space: pre;}
   <tspan x="380" y="610" fill="#8b949e">· </tspan><tspan fill="#e3b341">Website</tspan><tspan fill="#8b949e">: ........ </tspan><tspan fill="#a5d6ff">www.it-ahmadi.info</tspan>
 
 </text>
+
+<script type="text/javascript"><![CDATA[
+(function () {
+  var START = Date.UTC(2017, 3, 17, 0, 0, 0); // 2017-04-17 00:00 UTC
+  var el = document.getElementById('exp-timer');
+  if (!el) return;
+  function pad(n) { return n < 10 ? '0' + n : '' + n; }
+  function tick() {
+    var now = new Date();
+    if (now.getTime() < START) {
+      el.textContent = '+0y 0m 0d 00:00:00';
+      return;
+    }
+    var y = now.getUTCFullYear() - 2017;
+    var m = now.getUTCMonth() - 3;
+    var d = now.getUTCDate() - 17;
+    var h = now.getUTCHours();
+    var mi = now.getUTCMinutes();
+    var se = now.getUTCSeconds();
+    if (d < 0) {
+      d += new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), 0)).getUTCDate();
+      m -= 1;
+    }
+    if (m < 0) { m += 12; y -= 1; }
+    el.textContent = '+' + y + 'y ' + m + 'm ' + d + 'd ' + pad(h) + ':' + pad(mi) + ':' + pad(se);
+  }
+  tick();
+  setInterval(tick, 1000);
+})();
+]]></script>
 </svg>
