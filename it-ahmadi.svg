@@ -15,78 +15,1130 @@ size-adjust: 109%;
 .cc {fill: #616e7f;}
 text, tspan {white-space: pre;}
 
-/* 3D-like rotation of the whole ASCII portrait (character + background) */
-#portrait-3d {
-  overflow: visible;
-  transform-origin: 195px 315px;
-  animation: portrait-turn 5s ease-in-out infinite alternate;
+/* ASCII 3D rotation frames (character-grid resampling, no scaling) */
+.frame { visibility: hidden; animation-duration: 4.48s; animation-timing-function: step-end; animation-iteration-count: infinite; }
+.fr0 { visibility: visible; animation-name: fr0; }
+.fr1 { animation-name: fr1; }
+.fr2 { animation-name: fr2; }
+.fr3 { animation-name: fr3; }
+.fr4 { animation-name: fr4; }
+.fr5 { animation-name: fr5; }
+.fr6 { animation-name: fr6; }
+.fr7 { animation-name: fr7; }
+.fr8 { animation-name: fr8; }
+.fr9 { animation-name: fr9; }
+.fr10 { animation-name: fr10; }
+.fr11 { animation-name: fr11; }
+.fr12 { animation-name: fr12; }
+.fr13 { animation-name: fr13; }
+.fr14 { animation-name: fr14; }
+.fr15 { animation-name: fr15; }
+.fr16 { animation-name: fr16; }
+@keyframes fr0 {
+  0% { visibility: visible; }
+  3.125% { visibility: hidden; }
+  50% { visibility: visible; }
+  53.125% { visibility: hidden; }
 }
-@keyframes portrait-turn {
-  from { transform: perspective(1200px) rotateY(-24deg); }
-  to   { transform: perspective(1200px) rotateY(24deg); }
+@keyframes fr1 {
+  0% { visibility: hidden; }
+  3.125% { visibility: visible; }
+  6.25% { visibility: hidden; }
+  46.875% { visibility: visible; }
+  50% { visibility: hidden; }
+}
+@keyframes fr2 {
+  0% { visibility: hidden; }
+  6.25% { visibility: visible; }
+  9.375% { visibility: hidden; }
+  43.75% { visibility: visible; }
+  46.875% { visibility: hidden; }
+}
+@keyframes fr3 {
+  0% { visibility: hidden; }
+  9.375% { visibility: visible; }
+  12.5% { visibility: hidden; }
+  40.625% { visibility: visible; }
+  43.75% { visibility: hidden; }
+}
+@keyframes fr4 {
+  0% { visibility: hidden; }
+  12.5% { visibility: visible; }
+  15.625% { visibility: hidden; }
+  37.5% { visibility: visible; }
+  40.625% { visibility: hidden; }
+}
+@keyframes fr5 {
+  0% { visibility: hidden; }
+  15.625% { visibility: visible; }
+  18.75% { visibility: hidden; }
+  34.375% { visibility: visible; }
+  37.5% { visibility: hidden; }
+}
+@keyframes fr6 {
+  0% { visibility: hidden; }
+  18.75% { visibility: visible; }
+  21.875% { visibility: hidden; }
+  31.25% { visibility: visible; }
+  34.375% { visibility: hidden; }
+}
+@keyframes fr7 {
+  0% { visibility: hidden; }
+  21.875% { visibility: visible; }
+  25% { visibility: hidden; }
+  28.125% { visibility: visible; }
+  31.25% { visibility: hidden; }
+}
+@keyframes fr8 {
+  0% { visibility: hidden; }
+  25% { visibility: visible; }
+  28.125% { visibility: hidden; }
+}
+@keyframes fr9 {
+  0% { visibility: hidden; }
+  53.125% { visibility: visible; }
+  56.25% { visibility: hidden; }
+  96.875% { visibility: visible; }
+}
+@keyframes fr10 {
+  0% { visibility: hidden; }
+  56.25% { visibility: visible; }
+  59.375% { visibility: hidden; }
+  93.75% { visibility: visible; }
+  96.875% { visibility: hidden; }
+}
+@keyframes fr11 {
+  0% { visibility: hidden; }
+  59.375% { visibility: visible; }
+  62.5% { visibility: hidden; }
+  90.625% { visibility: visible; }
+  93.75% { visibility: hidden; }
+}
+@keyframes fr12 {
+  0% { visibility: hidden; }
+  62.5% { visibility: visible; }
+  65.625% { visibility: hidden; }
+  87.5% { visibility: visible; }
+  90.625% { visibility: hidden; }
+}
+@keyframes fr13 {
+  0% { visibility: hidden; }
+  65.625% { visibility: visible; }
+  68.75% { visibility: hidden; }
+  84.375% { visibility: visible; }
+  87.5% { visibility: hidden; }
+}
+@keyframes fr14 {
+  0% { visibility: hidden; }
+  68.75% { visibility: visible; }
+  71.875% { visibility: hidden; }
+  81.25% { visibility: visible; }
+  84.375% { visibility: hidden; }
+}
+@keyframes fr15 {
+  0% { visibility: hidden; }
+  71.875% { visibility: visible; }
+  75% { visibility: hidden; }
+  78.125% { visibility: visible; }
+  81.25% { visibility: hidden; }
+}
+@keyframes fr16 {
+  0% { visibility: hidden; }
+  75% { visibility: visible; }
+  78.125% { visibility: hidden; }
 }
 </style>
 <rect width="975px" height="620px" x="5" y="5" fill="#161b22" rx="15"/>
 
-<!-- ASCII Art Section (3D rotating portrait) -->
-<svg id="portrait-3d" x="0" y="0" width="380" height="620" viewBox="0 0 380 620" overflow="visible">
-<text x="15" y="20" fill="#c9d1d9" class="ascii" font-size="9.5px">
-<tspan x="15" y="23">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="34">@@@@@@@@@@@@@@@@@@@@@@@@@@@J           J@@@@@@@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="45">@@@@@@@@@@@@@@@@@@@@@@@@@                 v@@@@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="56">@@@@@@@@@@@@@@@@@@@@@@@@                   ^@@@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="67">@@@@@@@@@@@@@@@@@@@@@@@                     >@@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="78">@@@@@@@@@@@@@@@@@@@@@@v   }vOpMMMM@@MMaO|    @@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="89">@@@@@@@@@@@@@@@@@@@@@@v  ;jJpaMM@@@@@@Mapv   @@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="100">@@@@@@@@@@@@@@@@@@@@@@a  ;jOaM@@@@@@@@MaaO^ ^@@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="111">@@@@@@@@@@@@@@@@@@@@@@@  _jOaM@@@@@@@@MMpO| j@@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="122">@@@@@@@@@@@@@@@@@@@@@@@ ^>;;;^_vM@@MO|}|vJv;@@@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="133">@@@@@@@@@@@@@@@@@@@@@@v ^;;;^^^^}ap;  ^_||J^@@@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="144">@@@@@@@@@@@@@@@@@@@@@v_ >|j||jvvJMaJvjjjJJO_p@@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="155">@@@@@@@@@@@@@@@@@@@@@O| ;|OM@@Mpp@@aM@@MMpJ|@@@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="166">@@@@@@@@@@@@@@@@@@@@@@}^^}JM@@MOa@@MM@@MapvO@@@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="177">@@@@@@@@@@@@@@@@@@@@@@@} >|JOOv_^;>>vapaOOJ@@@@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="188">@@@@@@@@@@@@@@@@@@@@@@@@@;>||}vJppOJvj|jvJ@@@@@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="199">@@@@@@@@@@@@@@@@@@@@@@@@@>>_vJ|jOpO}}JOvj@@@@@@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="210">@@@@@@@@@@@@@@@@@@@@@@@@@} ^>jvj||||JOv|j@@@@@@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="221">@@@@@@@@@@@@@@@@@@@@@@@@@|   >JpaMappv_>a@@@@@@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="232">@@@@@@@@@@@@@@@@@@@@@@@@}>>    ;_|j|>^ _j@@@@@@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="243">@@@@@@@@@@@@@@@@@@@@@@p  _j|^        ;|v_ a@@@@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="254">@@@@@@@@@@@@@@@@@@@@j    _JJv_^    ^_vJJ>   v@@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="265">@@@@@@@@@@@@@@@M^         |OppOv}}}vOpOJ       ^j@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="276">@@@@@@@@@@@@}              ^paMapppaaap^             v@@@@@@@@@</tspan>
-<tspan x="15" y="287">@@@@@@@@                    ^MM@@@MMaa                   @@@@@@</tspan>
-<tspan x="15" y="298">@@@@@@                        J@J@@@^                     v@@@@</tspan>
-<tspan x="15" y="309">@@@@@                           aa@^                       J@@@</tspan>
-<tspan x="15" y="320">@@@@                             ^                          @@@</tspan>
-<tspan x="15" y="331">@@@@                                                        >@@</tspan>
-<tspan x="15" y="342">@@@_                                                         @@</tspan>
-<tspan x="15" y="353">@@@                                                          @@</tspan>
-<tspan x="15" y="364">@@M                                                          M@</tspan>
-<tspan x="15" y="375">@@p                                        it-ahmadi         @@</tspan>
-<tspan x="15" y="386">@@@                                                          j@</tspan>
-<tspan x="15" y="397">@@v                                                          ^@</tspan>
-<tspan x="15" y="408">@@|                                                           @</tspan>
-<tspan x="15" y="419">@@                                                            @</tspan>
-<tspan x="15" y="430">@@                                                            O</tspan>
-<tspan x="15" y="441">@J ^_vOppOv_^                                     ^_vOppOv_^ _@</tspan>
-<tspan x="15" y="452">@@^|JOpaaMaapO                                    _||jJpapOJj@@</tspan>
-<tspan x="15" y="463">@@^}vJOpppppOJ^                                ^;>}|vJOpOJv|_@@</tspan>
-<tspan x="15" y="474">@@ >jvJOOOJJvv}|jJJOOpaapppppOJJJvj|}|}||jjvJJJJJppppOOOJvj}_@@</tspan>
-<tspan x="15" y="485">@@ >|vvOJJvvj|_|vJOJOaaappOOOOOOOJOOJJOpJOJvOOOOOJJJJvJvjvj}p@@</tspan>
-<tspan x="15" y="496">@@;;}jvvJJJOpOv|vjj|_}|j|vJJJJvvvvjvvvvJOJvjvvvJvvvvvvvvvvj>@@@</tspan>
-<tspan x="15" y="507">@@p^_jvvjjvvJJJJOJJJvj>^   ^>}}}__>>__>_}__}}}}||jvvJOJJJv_v@@@</tspan>
-<tspan x="15" y="518">@@@ >|vJvj||||j|}j|jjJj}}_>^    ^;>;>;;;;;;>_>>__}||j|||_>;@@@@</tspan>
-<tspan x="15" y="529">@@@}^_jJJJvj|}}_>>}j|j|jjvjvvv}>     ^;;^^^^;>>>;^^^^^^^^^a@@@@</tspan>
-<tspan x="15" y="540">@@@@ ^;_}_}__>;;^^^^;;;;>>>>>_;>>>^                    ;O@@@@@@</tspan>
-<tspan x="15" y="551">@@@@@^                                              v@@@@@@@@@@</tspan>
-<tspan x="15" y="562">@@@@@@@@v                                           v@@@@@@@@@@</tspan>
-<tspan x="15" y="573">@@@@@@@@v                                           v@@@@@@@@@@</tspan>
-<tspan x="15" y="584">@@@@@@@@>                                           |@@@@@@@@@@</tspan>
-<tspan x="15" y="595">@@@@@@@@>                                           |@@@@@@@@@@</tspan>
-<tspan x="15" y="606">@@@@@@@@>                                           |@@@@@@@@@@</tspan>
-</text>
-</svg>
+<!-- ASCII Art Section (frame-based ASCII 3D rotation) -->
+<g id="ascii-frames">
+    <g id="frame0" class="frame fr0" style="animation-name: fr0">
+      <text x="15.0" y="20" fill="#c9d1d9" font-size="9.5px">
+      <tspan x="15.0" y="23">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="34">@@@@@@@@@@@@@@@@@@@@@@@@@@@J           J@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="45">@@@@@@@@@@@@@@@@@@@@@@@@@                 v@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="56">@@@@@@@@@@@@@@@@@@@@@@@@                   ^@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="67">@@@@@@@@@@@@@@@@@@@@@@@                     &gt;@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="78">@@@@@@@@@@@@@@@@@@@@@@v   }vOpMMMM@@MMaO|    @@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="89">@@@@@@@@@@@@@@@@@@@@@@v  ;jJpaMM@@@@@@Mapv   @@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="100">@@@@@@@@@@@@@@@@@@@@@@a  ;jOaM@@@@@@@@MaaO^ ^@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="111">@@@@@@@@@@@@@@@@@@@@@@@  _jOaM@@@@@@@@MMpO| j@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="122">@@@@@@@@@@@@@@@@@@@@@@@ ^&gt;;;;^_vM@@MO|}|vJv;@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="133">@@@@@@@@@@@@@@@@@@@@@@v ^;;;^^^^}ap;  ^_||J^@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="144">@@@@@@@@@@@@@@@@@@@@@v_ &gt;|j||jvvJMaJvjjjJJO_p@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="155">@@@@@@@@@@@@@@@@@@@@@O| ;|OM@@Mpp@@aM@@MMpJ|@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="166">@@@@@@@@@@@@@@@@@@@@@@}^^}JM@@MOa@@MM@@MapvO@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="177">@@@@@@@@@@@@@@@@@@@@@@@} &gt;|JOOv_^;&gt;&gt;vapaOOJ@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="188">@@@@@@@@@@@@@@@@@@@@@@@@@;&gt;||}vJppOJvj|jvJ@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="199">@@@@@@@@@@@@@@@@@@@@@@@@@&gt;&gt;_vJ|jOpO}}JOvj@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="210">@@@@@@@@@@@@@@@@@@@@@@@@@} ^&gt;jvj||||JOv|j@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="221">@@@@@@@@@@@@@@@@@@@@@@@@@|   &gt;JpaMappv_&gt;a@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="232">@@@@@@@@@@@@@@@@@@@@@@@@}&gt;&gt;    ;_|j|&gt;^ _j@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="243">@@@@@@@@@@@@@@@@@@@@@@p  _j|^        ;|v_ a@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="254">@@@@@@@@@@@@@@@@@@@@j    _JJv_^    ^_vJJ&gt;   v@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="265">@@@@@@@@@@@@@@@M^         |OppOv}}}vOpOJ       ^j@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="276">@@@@@@@@@@@@}              ^paMapppaaap^             v@@@@@@@@@</tspan>
+      <tspan x="15.0" y="287">@@@@@@@@                    ^MM@@@MMaa                   @@@@@@</tspan>
+      <tspan x="15.0" y="298">@@@@@@                        J@J@@@^                     v@@@@</tspan>
+      <tspan x="15.0" y="309">@@@@@                           aa@^                       J@@@</tspan>
+      <tspan x="15.0" y="320">@@@@                             ^                          @@@</tspan>
+      <tspan x="15.0" y="331">@@@@                                                        &gt;@@</tspan>
+      <tspan x="15.0" y="342">@@@_                                                         @@</tspan>
+      <tspan x="15.0" y="353">@@@                                                          @@</tspan>
+      <tspan x="15.0" y="364">@@M                                                          M@</tspan>
+      <tspan x="15.0" y="375">@@p                                        it-ahmadi         @@</tspan>
+      <tspan x="15.0" y="386">@@@                                                          j@</tspan>
+      <tspan x="15.0" y="397">@@v                                                          ^@</tspan>
+      <tspan x="15.0" y="408">@@|                                                           @</tspan>
+      <tspan x="15.0" y="419">@@                                                            @</tspan>
+      <tspan x="15.0" y="430">@@                                                            O</tspan>
+      <tspan x="15.0" y="441">@J ^_vOppOv_^                                     ^_vOppOv_^ _@</tspan>
+      <tspan x="15.0" y="452">@@^|JOpaaMaapO                                    _||jJpapOJj@@</tspan>
+      <tspan x="15.0" y="463">@@^}vJOpppppOJ^                                ^;&gt;}|vJOpOJv|_@@</tspan>
+      <tspan x="15.0" y="474">@@ &gt;jvJOOOJJvv}|jJJOOpaapppppOJJJvj|}|}||jjvJJJJJppppOOOJvj}_@@</tspan>
+      <tspan x="15.0" y="485">@@ &gt;|vvOJJvvj|_|vJOJOaaappOOOOOOOJOOJJOpJOJvOOOOOJJJJvJvjvj}p@@</tspan>
+      <tspan x="15.0" y="496">@@;;}jvvJJJOpOv|vjj|_}|j|vJJJJvvvvjvvvvJOJvjvvvJvvvvvvvvvvj&gt;@@@</tspan>
+      <tspan x="15.0" y="507">@@p^_jvvjjvvJJJJOJJJvj&gt;^   ^&gt;}}}__&gt;&gt;__&gt;_}__}}}}||jvvJOJJJv_v@@@</tspan>
+      <tspan x="15.0" y="518">@@@ &gt;|vJvj||||j|}j|jjJj}}_&gt;^    ^;&gt;;&gt;;;;;;;&gt;_&gt;&gt;__}||j|||_&gt;;@@@@</tspan>
+      <tspan x="15.0" y="529">@@@}^_jJJJvj|}}_&gt;&gt;}j|j|jjvjvvv}&gt;     ^;;^^^^;&gt;&gt;&gt;;^^^^^^^^^a@@@@</tspan>
+      <tspan x="15.0" y="540">@@@@ ^;_}_}__&gt;;;^^^^;;;;&gt;&gt;&gt;&gt;&gt;_;&gt;&gt;&gt;^                    ;O@@@@@@</tspan>
+      <tspan x="15.0" y="551">@@@@@^                                              v@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="562">@@@@@@@@v                                           v@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="573">@@@@@@@@v                                           v@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="584">@@@@@@@@&gt;                                           |@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="595">@@@@@@@@&gt;                                           |@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="606">@@@@@@@@&gt;                                           |@@@@@@@@@@</tspan>
+      </text>
+    </g>
+    <g id="frame1" class="frame" style="animation-name: fr1">
+      <text x="15.0" y="20" fill="#c9d1d9" font-size="9.5px">
+      <tspan x="20.68" y="23">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="34">@@@@@@@@@@@@@@@@@@@@@@@@@@J           J@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="45">@@@@@@@@@@@@@@@@@@@@@@@@                 v@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="56">@@@@@@@@@@@@@@@@@@@@@@@                   ^@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="67">@@@@@@@@@@@@@@@@@@@@@@                     &gt;@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="78">@@@@@@@@@@@@@@@@@@@@@v   }vOpMMMM@@MMaO|    @@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="89">@@@@@@@@@@@@@@@@@@@@@v  ;jJpaMM@@@@@@Mapv   @@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="100">@@@@@@@@@@@@@@@@@@@@@a  ;jOaM@@@@@@@@MaaO^ ^@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="111">@@@@@@@@@@@@@@@@@@@@@@  _jOaM@@@@@@@@MMpO| j@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="122">@@@@@@@@@@@@@@@@@@@@@@ ^&gt;;;;^_vM@@MO|}|vJv;@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="133">@@@@@@@@@@@@@@@@@@@@@v ^;;;^^^^}ap;  ^_||J^@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="144">@@@@@@@@@@@@@@@@@@@@v_ &gt;|j||jvvJMaJvjjjJJO_p@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="155">@@@@@@@@@@@@@@@@@@@@O| ;|OM@@Mpp@@aM@@MMpJ|@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="166">@@@@@@@@@@@@@@@@@@@@@}^^}JM@@MOa@@MM@@MapvO@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="177">@@@@@@@@@@@@@@@@@@@@@@} &gt;|JOOv_^;&gt;&gt;vapaOOJ@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="188">@@@@@@@@@@@@@@@@@@@@@@@@;&gt;||}vJppOJvj|jvJ@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="199">@@@@@@@@@@@@@@@@@@@@@@@@&gt;&gt;_vJ|jOpO}}JOvj@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="210">@@@@@@@@@@@@@@@@@@@@@@@@} ^&gt;jvj||||JOv|j@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="221">@@@@@@@@@@@@@@@@@@@@@@@@|   &gt;JpaMappv_&gt;a@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="232">@@@@@@@@@@@@@@@@@@@@@@@}&gt;&gt;    ;_|j|&gt;^ _j@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="243">@@@@@@@@@@@@@@@@@@@@@p  _j|^        ;|v_ a@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="254">@@@@@@@@@@@@@@@@@@@j    _JJv_^    ^_vJJ&gt;   v@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="265">@@@@@@@@@@@@@@M^         |OppOv}}}vOpOJ       ^j@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="276">@@@@@@@@@@@}              ^paMapppaaap^             v@@@@@@@@@</tspan>
+      <tspan x="20.68" y="287">@@@@@@@                    ^MM@@@MMaa                   @@@@@@</tspan>
+      <tspan x="20.68" y="298">@@@@@                        J@J@@@^                     v@@@@</tspan>
+      <tspan x="20.68" y="309">@@@@                           aa@^                       J@@@</tspan>
+      <tspan x="20.68" y="320">@@@                             ^                          @@@</tspan>
+      <tspan x="20.68" y="331">@@@                                                        &gt;@@</tspan>
+      <tspan x="20.68" y="342">@@_                                                         @@</tspan>
+      <tspan x="20.68" y="353">@@                                                          @@</tspan>
+      <tspan x="20.68" y="364">@M                                                          M@</tspan>
+      <tspan x="20.68" y="375">@p                                        it-ahmadi         @@</tspan>
+      <tspan x="20.68" y="386">@@                                                          j@</tspan>
+      <tspan x="20.68" y="397">@v                                                          ^@</tspan>
+      <tspan x="20.68" y="408">@|                                                           @</tspan>
+      <tspan x="20.68" y="419">@                                                            @</tspan>
+      <tspan x="20.68" y="430">@                                                            O</tspan>
+      <tspan x="20.68" y="441">@ ^_vOppOv_^                                     ^_vOppOv_^ _@</tspan>
+      <tspan x="20.68" y="452">@^|JOpaaMaapO                                    _||jJpapOJj@@</tspan>
+      <tspan x="20.68" y="463">@^}vJOpppppOJ^                                ^;&gt;}|vJOpOJv|_@@</tspan>
+      <tspan x="20.68" y="474">@ &gt;jvJOOOJJvv}|jJJOOpaapppppOJJJvj|}|}||jjvJJJJJppppOOOJvj}_@@</tspan>
+      <tspan x="20.68" y="485">@ &gt;|vvOJJvvj|_|vJOJOaaappOOOOOOOJOOJJOpJOJvOOOOOJJJJvJvjvj}p@@</tspan>
+      <tspan x="20.68" y="496">@;;}jvvJJJOpOv|vjj|_}|j|vJJJJvvvvjvvvvJOJvjvvvJvvvvvvvvvvj&gt;@@@</tspan>
+      <tspan x="20.68" y="507">@p^_jvvjjvvJJJJOJJJvj&gt;^   ^&gt;}}}__&gt;&gt;__&gt;_}__}}}}||jvvJOJJJv_v@@@</tspan>
+      <tspan x="20.68" y="518">@@ &gt;|vJvj||||j|}j|jjJj}}_&gt;^    ^;&gt;;&gt;;;;;;;&gt;_&gt;&gt;__}||j|||_&gt;;@@@@</tspan>
+      <tspan x="20.68" y="529">@@}^_jJJJvj|}}_&gt;&gt;}j|j|jjvjvvv}&gt;     ^;;^^^^;&gt;&gt;&gt;;^^^^^^^^^a@@@@</tspan>
+      <tspan x="20.68" y="540">@@@ ^;_}_}__&gt;;;^^^^;;;;&gt;&gt;&gt;&gt;&gt;_;&gt;&gt;&gt;^                    ;O@@@@@@</tspan>
+      <tspan x="20.68" y="551">@@@@^                                              v@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="562">@@@@@@@v                                           v@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="573">@@@@@@@v                                           v@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="584">@@@@@@@&gt;                                           |@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="595">@@@@@@@&gt;                                           |@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="606">@@@@@@@&gt;                                           |@@@@@@@@@@</tspan>
+      </text>
+    </g>
+    <g id="frame2" class="frame" style="animation-name: fr2">
+      <text x="15.0" y="20" fill="#c9d1d9" font-size="9.5px">
+      <tspan x="94.48" y="23">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="34">@@@@@@@@@@@@@@@@@@@@@@@@@@J           J@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="45">@@@@@@@@@@@@@@@@@@@@@@@@                 v@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="56">@@@@@@@@@@@@@@@@@@@@@@@                   ^@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="67">@@@@@@@@@@@@@@@@@@@@@@                     &gt;@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="78">@@@@@@@@@@@@@@@@@@@@@v   }vOpMMMM@@MMaO|    @@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="89">@@@@@@@@@@@@@@@@@@@@@v  ;jJpaMM@@@@@@Mapv   @@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="100">@@@@@@@@@@@@@@@@@@@@@a  ;jOaM@@@@@@@@MaaO^ ^@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="111">@@@@@@@@@@@@@@@@@@@@@@  _jOaM@@@@@@@@MMpO| j@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="122">@@@@@@@@@@@@@@@@@@@@@@ ^&gt;;;;^_vM@@MO|}|vJv;@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="133">@@@@@@@@@@@@@@@@@@@@@v ^;;;^^^^}ap;  ^_||J^@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="144">@@@@@@@@@@@@@@@@@@@@v_ &gt;|j||jvvJMaJvjjjJJO_p@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="155">@@@@@@@@@@@@@@@@@@@@O| ;|OM@@Mpp@@aM@@MMpJ|@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="166">@@@@@@@@@@@@@@@@@@@@@}^^}JM@@MOa@@MM@@MapvO@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="177">@@@@@@@@@@@@@@@@@@@@@@} &gt;|JOOv_^;&gt;&gt;vapaOOJ@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="188">@@@@@@@@@@@@@@@@@@@@@@@@;&gt;||}vJppOJvj|jvJ@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="199">@@@@@@@@@@@@@@@@@@@@@@@@&gt;&gt;_vJ|jOpO}}JOvj@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="210">@@@@@@@@@@@@@@@@@@@@@@@@} ^&gt;jvj||||JOv|j@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="221">@@@@@@@@@@@@@@@@@@@@@@@@|   &gt;JpaMappv_&gt;a@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="232">@@@@@@@@@@@@@@@@@@@@@@@}&gt;&gt;    ;_|j|&gt;^ _j@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="243">@@@@@@@@@@@@@@@@@@@@@p  _j|^        ;|v_ a@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="254">@@@@@@@@@@@@@@@@@@@j    _JJv_^    ^_vJJ&gt;   v@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="265">@@@@@@@@@@@@@@M^         |OppOv}}}vOpOJ       ^j@@@@@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="276">@@@@@@@@@@@}              ^paMapppaaap^             v@@@@@@@@@</tspan>
+      <tspan x="20.68" y="287">@@@@@@@@                   ^MM@@@MMaa                    @@@@@</tspan>
+      <tspan x="20.68" y="298">@@@@@@                       J@J@@@^                      v@@@</tspan>
+      <tspan x="20.68" y="309">@@@@@                          aa@^                        J@@</tspan>
+      <tspan x="20.68" y="320">@@@@                            ^                           @@</tspan>
+      <tspan x="20.68" y="331">@@@@                                                        &gt;@</tspan>
+      <tspan x="20.68" y="342">@@@_                                                         @</tspan>
+      <tspan x="20.68" y="353">@@@                                                          @</tspan>
+      <tspan x="20.68" y="364">@@M                                                          M</tspan>
+      <tspan x="20.68" y="375">@@p                                       it-ahmadi          @</tspan>
+      <tspan x="20.68" y="386">@@@                                                          j</tspan>
+      <tspan x="20.68" y="397">@@v                                                          ^</tspan>
+      <tspan x="20.68" y="408">@@|</tspan>
+      <tspan x="20.68" y="419">@@</tspan>
+      <tspan x="20.68" y="430">@@</tspan>
+      <tspan x="20.68" y="441">@J ^_vOppOv^                                     ^_vOpppOv_^ _</tspan>
+      <tspan x="20.68" y="452">@@^|JOpaaMapO                                    _||jJppapOJj@</tspan>
+      <tspan x="20.68" y="463">@@^}vJOppppOJ^                                ^;&gt;}|vJOppOJv|_@</tspan>
+      <tspan x="20.68" y="474">@@ &gt;jvJOOOJvv}|jJJOOpaapppppOJJJvj|}|}||jjvJJJJJppppOOOOJvj}_@</tspan>
+      <tspan x="20.68" y="485">@@ &gt;|vvOJJvj|_|vJOJOaaappOOOOOOOJOOJJOpJOJvOOOOOJJJJvJvvjvj}p@</tspan>
+      <tspan x="20.68" y="496">@@p;}jvvJJJpOv|vjj|_}|j|vJJJJvvvvjvvvvJOJvjvvvJvvvvvvvvvvvj&gt;p@</tspan>
+      <tspan x="20.68" y="507">@@@ _jvvjjvJJJJOJJJvj&gt;^   ^&gt;}}}__&gt;&gt;__&gt;_}__}}}}||jvvJOJJJJvj&gt;@@</tspan>
+      <tspan x="20.68" y="518">@@@}^|vJvj|||j|}j|jjJj}}_&gt;^    ^;&gt;;&gt;;;;;;;&gt;_&gt;&gt;__}||j||||_v_v@@</tspan>
+      <tspan x="20.68" y="529">@@@@ ^;JJJv|}}_&gt;&gt;}j|j|jjvjvvv}&gt;     ^;;^^^^;&gt;&gt;&gt;;^^^^^^^^_&gt;;@@@</tspan>
+      <tspan x="20.68" y="540">@@@@@^  }_}_&gt;;;^^^^;;;;&gt;&gt;&gt;&gt;&gt;_;&gt;&gt;&gt;^                    ^^^^a@@@</tspan>
+      <tspan x="20.68" y="551">@@@@@@@@v                                          v@ ;;O@@@@@</tspan>
+      <tspan x="20.68" y="562">@@@@@@@@v                                          v@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="573">@@@@@@@@&gt;                                          v@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="584">@@@@@@@@&gt;                                          v@@@@@@@@@@</tspan>
+      <tspan x="20.68" y="595">@@@@@@@@&gt;                                          |@@@@@@@@@@</tspan>
+      <tspan x="310.21" y="606">|@@@@@@@@@@</tspan>
+      </text>
+    </g>
+    <g id="frame3" class="frame" style="animation-name: fr3">
+      <text x="15.0" y="20" fill="#c9d1d9" font-size="9.5px">
+      <tspan x="128.54" y="23">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="34">@@@@@@@@@@@@@@@@@@@@@@@@@J           J@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="45">@@@@@@@@@@@@@@@@@@@@@@@                 v@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="56">@@@@@@@@@@@@@@@@@@@@@@                   ^@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="67">@@@@@@@@@@@@@@@@@@@@@                     &gt;@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="78">@@@@@@@@@@@@@@@@@@@@v   }vOpMMMM@@MMaO|    @@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="89">@@@@@@@@@@@@@@@@@@@@v  ;jJpaMM@@@@@@Mapv   @@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="100">@@@@@@@@@@@@@@@@@@@@a  ;jOaM@@@@@@@@MaaO^ ^@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="111">@@@@@@@@@@@@@@@@@@@@@  _jOaM@@@@@@@@MMpO| j@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="122">@@@@@@@@@@@@@@@@@@@@@ ^&gt;;;;^_vM@@MO|}|vJv;@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="133">@@@@@@@@@@@@@@@@@@@@v ^;;;^^^^}ap;  ^_||J^@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="144">@@@@@@@@@@@@@@@@@@@v_ &gt;|j||jvvJMaJvjjjJJO_p@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="155">@@@@@@@@@@@@@@@@@@@O| ;|OM@@Mpp@@aM@@MMpJ|@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="166">@@@@@@@@@@@@@@@@@@@@}^^}JM@@MOa@@MM@@MapvO@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="177">@@@@@@@@@@@@@@@@@@@@@} &gt;|JOOv_^;&gt;&gt;vapaOOJ@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="188">@@@@@@@@@@@@@@@@@@@@@@@;&gt;||}vJppOJvj|jvJ@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="199">@@@@@@@@@@@@@@@@@@@@@@@&gt;&gt;_vJ|jOpO}}JOvj@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="210">@@@@@@@@@@@@@@@@@@@@@@@} ^&gt;jvj||||JOv|j@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="221">@@@@@@@@@@@@@@@@@@@@@@@|   &gt;JpaMappv_&gt;a@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="232">@@@@@@@@@@@@@@@@@@@@@@}&gt;&gt;    ;_|j|&gt;^ _j@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="243">@@@@@@@@@@@@@@@@@@@@p  _j|^        ;|v_ a@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="254">@@@@@@@@@@@@@@@@@@j    _JJv_^    ^_vJJ&gt;   v@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="265">@@@@@@@@@@@@@@M         |OppOv}}}vOpOJ       ^j@@@@@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="276">@@@@@@@@@@@}             ^paMapppaaap^             vv@@@@@@@@</tspan>
+      <tspan x="26.35" y="287">@@@@@@@                   ^MM@@@MMaa                    @@@@@</tspan>
+      <tspan x="26.35" y="298">@@@@@                       J@J@@@^                      v@@@</tspan>
+      <tspan x="26.35" y="309">@@@@                          aa@^                        J@@</tspan>
+      <tspan x="26.35" y="320">@@@                            ^                           @@</tspan>
+      <tspan x="26.35" y="331">@@@                                                        &gt;@</tspan>
+      <tspan x="26.35" y="342">@@@                                                         @</tspan>
+      <tspan x="26.35" y="353">@@@                                                         @</tspan>
+      <tspan x="26.35" y="364">@@M                                                         M</tspan>
+      <tspan x="26.35" y="375">@@p                                      it-ahmadi          @</tspan>
+      <tspan x="26.35" y="386">@@@                                                         j</tspan>
+      <tspan x="26.35" y="397">@@v                                                         ^</tspan>
+      <tspan x="26.35" y="408">@@|</tspan>
+      <tspan x="26.35" y="419">@@</tspan>
+      <tspan x="26.35" y="430">@@</tspan>
+      <tspan x="26.35" y="441">@@^_vOppOv_^                                    ^_vOOppOv_</tspan>
+      <tspan x="26.35" y="452">@@^vJpaaMaapO                                   _||jjJpav_^ _</tspan>
+      <tspan x="26.35" y="463">@@ jvJOppppOJ^                               ^;&gt;}|vJJOpapOJj@</tspan>
+      <tspan x="26.35" y="474">@@ |vvOJOJJvv}|JJOOpaapppppOJJJvj|}|}||jjvJJJJJppppOJOpOJv|_@</tspan>
+      <tspan x="26.35" y="485">@@;}jvvJJJvj|_|JOJOaaappOOOOOOOJOOJJOpJOJvOOOOOJJJJOOOOJvj}_@</tspan>
+      <tspan x="26.35" y="496">@@p_jvvjjvvpOv|jj|_}|j|vJJJJvvvvjvvvvJOJvjvvvJvvvJJvvJvjvj}p@</tspan>
+      <tspan x="26.35" y="507">@@@&gt;|vJvj|||JJJJJJvj&gt;^   ^&gt;}}}__&gt;&gt;__&gt;_}__}}}}||jvvvvvvvvvj&gt;@@</tspan>
+      <tspan x="26.35" y="518">@@@^_jJJJvj|}j|j|jjJj}}_&gt;^    ^;&gt;;&gt;;;;;;;&gt;_&gt;&gt;__jvvJOOJJJv_v@@</tspan>
+      <tspan x="26.35" y="529">@@@ ^;_}_}__&gt;;_&gt;}j|j|jjvjvvv}&gt;     ^;;^^^^;&gt;&gt;&gt;_}||j||||_&gt;;@@@</tspan>
+      <tspan x="26.35" y="540">@@@@^         ;^^^;;;;&gt;&gt;&gt;&gt;&gt;_;&gt;&gt;&gt;^            &gt;;^^^^^^^^^^a@@@</tspan>
+      <tspan x="26.35" y="551">@@@@@@@v                                              ;O@@@@@</tspan>
+      <tspan x="26.35" y="562">@@@@@@@v                                          v@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="573">@@@@@@@&gt;                                          v@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="584">@@@@@@@&gt;                                          v@@@@@@@@@@</tspan>
+      <tspan x="26.35" y="595">@@@@@@@&gt;                                          |@@@@@@@@@@</tspan>
+      <tspan x="310.21" y="606">|@@@@@@@@@@</tspan>
+      </text>
+    </g>
+    <g id="frame4" class="frame" style="animation-name: fr4">
+      <text x="15.0" y="20" fill="#c9d1d9" font-size="9.5px">
+      <tspan x="145.58" y="23">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="43.39" y="34">@@@@@@@@@@@@@@@@@@@@@@J           J@ v@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="45">@@@@@@@@@@@@@@@@@@@@@@                  ^@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="56">@@@@@@@@@@@@@@@@@@@@@                    &gt;@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="67">@@@@@@@@@@@@@@@@@@@@                      @@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="78">@@@@@@@@@@@@@@@@@@@v   }vOpMMMM@@MMaO|    @@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="89">@@@@@@@@@@@@@@@@@@@v  ;jJpaMM@@@@@@Mapv  ^@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="100">@@@@@@@@@@@@@@@@@@@a  ;jOaM@@@@@@@@MaaO^ j@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="111">@@@@@@@@@@@@@@@@@@@@  _jOaM@@@@@@@@MMpO| j@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="122">@@@@@@@@@@@@@@@@@@@@ ^&gt;;;;^_vM@@MO|}|vJv;@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="133">@@@@@@@@@@@@@@@@@@@v ^;;;^^^^}ap;  ^_||J^@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="144">@@@@@@@@@@@@@@@@@@v_ &gt;|j||jvvJMaJvjjjJJO_p@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="155">@@@@@@@@@@@@@@@@@@O| ;|OM@@Mpp@@aM@@MMpJ|@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="166">@@@@@@@@@@@@@@@@@@@}^^}JM@@MOa@@MM@@MapvO@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="177">@@@@@@@@@@@@@@@@@@@@} &gt;|JOOv_^;&gt;&gt;vapaOOJ@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="188">@@@@@@@@@@@@@@@@@@@@@@;&gt;||}vJppOJvj|jvJ@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="199">@@@@@@@@@@@@@@@@@@@@@@&gt;&gt;_vJ|jOpO}}JOvj@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="210">@@@@@@@@@@@@@@@@@@@@@@} ^&gt;jvj||||JOv|j@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="221">@@@@@@@@@@@@@@@@@@@@@@|   &gt;JpaMappv_&gt;a@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="232">@@@@@@@@@@@@@@@@@@@@@}&gt;&gt;    ;_|j|&gt;^ _j@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="243">@@@@@@@@@@@@@@@@@@@p  _j|^        ;|v_ a@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="254">@@@@@@@@@@@@@@@@@@    _JJv_^    ^_vJJ&gt;   v@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="265">@@@@@@@@@@@@@M^        |OppOv}}}vOpOJ       ^j@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="276">@@@@@@@@@@}             ^paMapppaaap^              v@@@@@@@@</tspan>
+      <tspan x="32.03" y="287">@@@@@@@                  ^MM@@@MMaa                    @@@@@</tspan>
+      <tspan x="32.03" y="298">@@@@@                      J@J@@@^                      v@@@</tspan>
+      <tspan x="32.03" y="309">@@@@                         aa@^                        J@@</tspan>
+      <tspan x="32.03" y="320">@@@                           ^                           @@</tspan>
+      <tspan x="32.03" y="331">@@@                                                       &gt;@</tspan>
+      <tspan x="32.03" y="342">@@_                                                        @</tspan>
+      <tspan x="32.03" y="353">@@                                                         @</tspan>
+      <tspan x="32.03" y="364">@M                                                         M</tspan>
+      <tspan x="32.03" y="375">@p                                      it-ahmadi          @</tspan>
+      <tspan x="32.03" y="386">@@                                                         j</tspan>
+      <tspan x="32.03" y="397">@v                                                         ^</tspan>
+      <tspan x="32.03" y="408">@                                                          ^</tspan>
+      <tspan x="32.03" y="419">@</tspan>
+      <tspan x="32.03" y="430">J ^_vOp</tspan>
+      <tspan x="32.03" y="441">@^|JOpaMa_^                                    ^_v</tspan>
+      <tspan x="32.03" y="452">@^}vJOpppppO                                   __vvOppOv_^ _</tspan>
+      <tspan x="32.03" y="463">@ &gt;jvJOOJJvv^                               ^;&gt;_|||jJpapOJj@</tspan>
+      <tspan x="32.03" y="474">@ &gt;|vvOJvvj|_|jJJOpaapppppOJJJvj|}|}||jjvJJJJ;&gt;}|vvJOpOJv|_@</tspan>
+      <tspan x="32.03" y="485">@;;}jvvJJOpOv|vJOJaaappOOOOOOOJOOJJOpJOJvOOOJJpppppOOOJvj}_@</tspan>
+      <tspan x="32.03" y="496">@p^_jvvjvvJJJJOjj|}|j|vJJJJvvvvjvvvvJOJvjvvOOOJJJJJvJvjvj}p@</tspan>
+      <tspan x="32.03" y="507">@@ &gt;|vJj||||j|}JJJj&gt;^   ^&gt;}}}__&gt;&gt;__&gt;_}__}}vvJvvvvvvvvvvvj&gt;@@</tspan>
+      <tspan x="32.03" y="518">@@}^_jJJvj|}}_&gt;&gt;|jJj}}_&gt;^    ^;&gt;;&gt;;;;;;;&gt;_}}||jvvJJOJJJv_v@@</tspan>
+      <tspan x="32.03" y="529">@@@ ^;__}__&gt;;;^^^jj|jjvjvvv}&gt;     ^;;^^^^_&gt;&gt;__}||jj|||_&gt;;@@@</tspan>
+      <tspan x="32.03" y="540">@@@@^            ^;;;&gt;&gt;&gt;&gt;&gt;_;&gt;&gt;&gt;^        ^;&gt;&gt;&gt;;^^^^^^^^^^a@@@</tspan>
+      <tspan x="32.03" y="551">@@@@@@@                                              ;O@@@@@</tspan>
+      <tspan x="32.03" y="562">@@@@@@@                                          vv@@@@@@@@@</tspan>
+      <tspan x="32.03" y="573">@@@@@@@                                          vv@@@@@@@@@</tspan>
+      <tspan x="32.03" y="584">@@@@@@@                                          vv@@@@@@@@@</tspan>
+      <tspan x="43.39" y="595">@@@@@                                          ||@@@@@@@@@</tspan>
+      <tspan x="310.21" y="606">||@@@@@@@@@</tspan>
+      </text>
+    </g>
+    <g id="frame5" class="frame" style="animation-name: fr5">
+      <text x="15.0" y="20" fill="#c9d1d9" font-size="9.5px">
+      <tspan x="156.93" y="23">@@@@@@@@@@@@@@J@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="77.45" y="34">@@@@@@@@@@@@@@@@J              v@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="45">@@@@@@@@@@@@@@@@@@@@@@                  ^@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="56">@@@@@@@@@@@@@@@@@@@@@                    &gt;@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="67">@@@@@@@@@@@@@@@@@@@@                 |    @@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="78">@@@@@@@@@@@@@@@@@@@@   }vOpMMMM@@MMaOpv   @@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="89">@@@@@@@@@@@@@@@@@@@@  ;jJpaMM@@@@@@MapO^ ^@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="100">@@@@@@@@@@@@@@@@@@@@  ;jOaM@@@@@@@@MaaO| j@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="111">@@@@@@@@@@@@@@@@@@@@  _jOaM@@@@@@@@MMpOv;@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="122">@@@@@@@@@@@@@@@@@@@@ ^&gt;;;;^_vM@@MO|}|vJJ^@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="133">@@@@@@@@@@@@@@@@@@@@ ^;;;^^^^}ap;  ^_||J_p@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="144">@@@@@@@@@@@@@@@@@@@v &gt;|j||jvvJMaJvjjjJJO_@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="155">@@@@@@@@@@@@@@@@@@@O ;|OM@@Mpp@@aM@@MMpJ|@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="166">@@@@@@@@@@@@@@@@@@@@^^}JM@@MOa@@MM@@MapvO@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="177">@@@@@@@@@@@@@@@@@@@@} &gt;|JOOv_^;&gt;&gt;vapaOOJ@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="188">@@@@@@@@@@@@@@@@@@@@@@;&gt;||}vJppOJvj|jvJ@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="199">@@@@@@@@@@@@@@@@@@@@@@&gt;&gt;_vJ|jOpO}}JOvj@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="210">@@@@@@@@@@@@@@@@@@@@@@} ^&gt;jvj||||JOv|j@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="221">@@@@@@@@@@@@@@@@@@@@@@|   &gt;JpaMappv_&gt;a@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="232">@@@@@@@@@@@@@@@@@@@@@}&gt;&gt;    ;_|j|&gt;^ _j@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="243">@@@@@@@@@@@@@@@@@@@@  _j|^        ;|v_ a@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="254">@@@@@@@@@@@@@@@@@@j   _JJv_^    ^_vJJ&gt;   v@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="265">@@@@@@@@@@@@@M^        |OppOv}}}vOpOJ       ^j@@@@@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="276">@@@@@@@@@@@             ^paMapppaaap^             vv@@@@@@@@</tspan>
+      <tspan x="32.03" y="287">@@@@@@@                  ^MM@@@MMaa                    @@@@@</tspan>
+      <tspan x="32.03" y="298">@@@@@                      J@J@@@^                      v@@@</tspan>
+      <tspan x="32.03" y="309">@@@@@                        aa@^                        J@@</tspan>
+      <tspan x="32.03" y="320">@@@@                          ^                           @@</tspan>
+      <tspan x="32.03" y="331">@@@@                                                      &gt;@</tspan>
+      <tspan x="32.03" y="342">@@@_                                                       @</tspan>
+      <tspan x="32.03" y="353">@@@                                                        @</tspan>
+      <tspan x="32.03" y="364">@@M                                                        M</tspan>
+      <tspan x="32.03" y="375">@@p                                     it-ahmadi          @</tspan>
+      <tspan x="32.03" y="386">@@@                                                        j</tspan>
+      <tspan x="32.03" y="397">@@|                                                        j</tspan>
+      <tspan x="32.03" y="408">@@                                                         ^</tspan>
+      <tspan x="32.03" y="419">@@</tspan>
+      <tspan x="32.03" y="430">@J ^_OppOv_</tspan>
+      <tspan x="32.03" y="441">@@^|JpaaMaaO</tspan>
+      <tspan x="32.03" y="452">@@^}vOpppppJ^                                  ^_vOOppOv_^ _</tspan>
+      <tspan x="32.03" y="463">@@ &gt;jJOOOJJv}|j                                _||jjJpapOJj@</tspan>
+      <tspan x="32.03" y="474">@@ &gt;|vOJJvv|_|vJJOOpapppppOJJJvj|}|}||jjvJ  ^;&gt;}|vJJOpOJv|_@</tspan>
+      <tspan x="32.03" y="485">@@;;}vvJJJOOv|vjjJOaappOOOOOOOJOOJJOpJOJvJJJJJppppOOOOJvj}_@</tspan>
+      <tspan x="32.03" y="496">@@p^_vvjjvvJJJOJJJ_}j|vJJJJvvvvjvvvvJOJvvOOOOOJJJJvvJvjvj}p@</tspan>
+      <tspan x="32.03" y="507">@@@ &gt;vJvj|||j|}j|jvj^   ^&gt;}}}__&gt;&gt;__&gt;_}_vjvvvJvvvvvvvvvvvj&gt;@@</tspan>
+      <tspan x="32.03" y="518">@@@}^jJJJvj}}_&gt;&gt;}j|J}}_&gt;^    ^;&gt;;&gt;;;;;;_}}}}||jvvJOOJJJv_v@@</tspan>
+      <tspan x="32.03" y="529">@@@@ ;_}_}_&gt;;;^^^^;jjjvjvvv}&gt;     ^;;^;;&gt;_&gt;&gt;__}||j||||_&gt;;@@@</tspan>
+      <tspan x="32.03" y="540">@@@@@               ;&gt;&gt;&gt;&gt;&gt;_;&gt;&gt;&gt;^      ^^^;&gt;&gt;&gt;;^^^^^^^^^^a@@@</tspan>
+      <tspan x="32.03" y="551">@@@@@@@v                                             ;O@a@@@</tspan>
+      <tspan x="32.03" y="562">@@@@@@@v                                         v@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="573">@@@@@@@&gt;                                         v@@@@@@@@@@</tspan>
+      <tspan x="32.03" y="584">@@@@@@@&gt;                                         v@@@@@@@@@@</tspan>
+      <tspan x="310.21" y="595">|@@@@@@@@@@</tspan>
+      <tspan x="310.21" y="606">|@@@@@@@@@@</tspan>
+      </text>
+    </g>
+    <g id="frame6" class="frame" style="animation-name: fr6">
+      <text x="15.0" y="20" fill="#c9d1d9" font-size="9.5px">
+      <tspan x="162.61" y="23">@@@@@@@@@@@  J@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="94.48" y="34">@@@@@@@@@@@@@J              v@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="37.71" y="45">@@@@@@@@@@@@@@@@@@@@@                  ^@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="37.71" y="56">@@@@@@@@@@@@@@@@@@@@@                   &gt;@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="37.71" y="67">@@@@@@@@@@@@@@@@@@@@@             aO|    @@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="37.71" y="78">@@@@@@@@@@@@@@@@@@@@  }vOpMMMM@@MMaapv   @@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="37.71" y="89">@@@@@@@@@@@@@@@@@@@v ;jJpaMM@@@@@@MaaO^ ^@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="37.71" y="100">@@@@@@@@@@@@@@@@@@@v ;jOaM@@@@@@@@MapO| j@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="37.71" y="111">@@@@@@@@@@@@@@@@@@@@ _jOaM@@@@@@@@MMvJv;@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="37.71" y="122">@@@@@@@@@@@@@@@@@@@@ &gt;;;;^_vM@@MO|}|v|J^@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="37.71" y="133">@@@@@@@@@@@@@@@@@@@v ;;;^^^^}ap;  ^_|JO_p@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="37.71" y="144">@@@@@@@@@@@@@@@@@@v_ |j||jvvJMaJvjjjJJJ|@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="37.71" y="155">@@@@@@@@@@@@@@@@@@O| |OM@@Mpp@@aM@@MMpvO@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="37.71" y="166">@@@@@@@@@@@@@@@@@@@}^}JM@@MOa@@MM@@Mapv@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="37.71" y="177">@@@@@@@@@@@@@@@@@@@@}&gt;|JOOv_^;&gt;&gt;vapaOOJ@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="37.71" y="188">@@@@@@@@@@@@@@@@@@@@@;&gt;||}vJppOJvj|jvJ@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="37.71" y="199">@@@@@@@@@@@@@@@@@@@@@&gt;&gt;_vJ|jOpO}}JOvj@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="37.71" y="210">@@@@@@@@@@@@@@@@@@@@@} ^&gt;jvj||||JOv|j@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="37.71" y="221">@@@@@@@@@@@@@@@@@@@@@|   &gt;JpaMappv_&gt;a@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="37.71" y="232">@@@@@@@@@@@@@@@@@@@@@&gt;&gt;    ;_|j|&gt;^ _j@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="37.71" y="243">@@@@@@@@@@@@@@@@@@@p _j|^        ;|v_ a@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="37.71" y="254">@@@@@@@@@@@@@@@@@j   _JJv_^    ^_vJJ&gt;   v@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="37.71" y="265">@@@@@@@@@@@@@^        |OppOv}}}vOpOJ       ^j@@@@@@@@@@@@@@</tspan>
+      <tspan x="37.71" y="276">@@@@@@@@@@}            ^paMapppaaap^             v@@@@@@@@@</tspan>
+      <tspan x="37.71" y="287">@@@@@@@                 ^MM@@@MMaa                    @@@@@</tspan>
+      <tspan x="37.71" y="298">@@@@@                     J@J@@@^                      v@@@</tspan>
+      <tspan x="37.71" y="309">@@@@                        aa@^                        J@@</tspan>
+      <tspan x="37.71" y="320">@@@                          ^                           @@</tspan>
+      <tspan x="37.71" y="331">@@@                                                      &gt;@</tspan>
+      <tspan x="37.71" y="342">@@@                                                       @</tspan>
+      <tspan x="37.71" y="353">@@@                                                       @</tspan>
+      <tspan x="37.71" y="364">@@M                                                       M</tspan>
+      <tspan x="37.71" y="375">@@p                                    it-ahmadi          M</tspan>
+      <tspan x="37.71" y="386">@@v                                                       @</tspan>
+      <tspan x="37.71" y="397">@@|                                                       j</tspan>
+      <tspan x="37.71" y="408">@@                                                        ^</tspan>
+      <tspan x="37.71" y="419">@@</tspan>
+      <tspan x="37.71" y="430">@J _vOpOv_^</tspan>
+      <tspan x="37.71" y="441">@@^JOpaMaapO</tspan>
+      <tspan x="37.71" y="452">@@^vJOppppOJ^                                 ^_vOpppOv_^ _</tspan>
+      <tspan x="37.71" y="463">@@ jvJOOJJvv}jJJO                             _||jJJpapOJj@</tspan>
+      <tspan x="37.71" y="474">@@ |vvOJvvj|_vJOJOpaappppOJJJvj|}|}||j     ^;&gt;}|vJOOpOJv|_@</tspan>
+      <tspan x="37.71" y="485">@@;}jvvJJOpOvvjj|_aaapOOOOOOOJOOJJOpJOjvJJJJJppppOOOOJvj}_@</tspan>
+      <tspan x="37.71" y="496">@@p_jvvjvvJJJOJJJv}|jvJJJJvvvvjvvvvJOOJvOOOOOJJJJvJJvjvj}p@</tspan>
+      <tspan x="37.71" y="507">@@@&gt;|vJj||||j}j|jjJ&gt;^  ^&gt;}}}__&gt;&gt;__&gt;_}JvjvvvJvvvvvvvvvvvj}p@</tspan>
+      <tspan x="37.71" y="518">@@@ _jJJvj|}}&gt;&gt;}j|jj}_&gt;^    ^;&gt;;&gt;;;;}__}}}}||jvvJOJJJJvj&gt;@@</tspan>
+      <tspan x="37.71" y="529">@@@@^ __}__&gt;;^^^^;;;jvjvvv}&gt;     ^;;;;;&gt;_&gt;&gt;__}||j||||Jv_v@@</tspan>
+      <tspan x="37.71" y="540">@@@@@@@             ;&gt;&gt;&gt;&gt;_;&gt;&gt;&gt;^    ;^^^^;&gt;&gt;&gt;;^^^^^^^|_&gt;;@@@</tspan>
+      <tspan x="37.71" y="551">@@@@@@@                                            ^^^^a@@@</tspan>
+      <tspan x="37.71" y="562">@@@@@@@                                         v   ;O@@@@@</tspan>
+      <tspan x="37.71" y="573">@@@@@@@                                         v@@@@@@@@@@</tspan>
+      <tspan x="37.71" y="584">@@@@@@@                                         v@@@@@@@@@@</tspan>
+      <tspan x="310.21" y="595">v@@@@@@@@@@</tspan>
+      <tspan x="310.21" y="606">|@@@@@@@@@@</tspan>
+      </text>
+    </g>
+    <g id="frame7" class="frame" style="animation-name: fr7">
+      <text x="15.0" y="20" fill="#c9d1d9" font-size="9.5px">
+      <tspan x="168.28" y="23">@@@@@@@@@@  J@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="111.51" y="34">@@@@@@@@@@J              v@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="54.74" y="45">@@@@@@@@@@@@@@@@@@@                 ^@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="43.39" y="56">@@@@@@@@@@@@@@@@@@@@@                  &gt;@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="43.39" y="67">@@@@@@@@@@@@@@@@@@@@            MaO|    @@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="43.39" y="78">@@@@@@@@@@@@@@@@@@@  }vOpMMMM@@MMMapv   @@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="43.39" y="89">@@@@@@@@@@@@@@@@@@v  jJpaMM@@@@@@MaaO^ ^@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="43.39" y="100">@@@@@@@@@@@@@@@@@@v  jOaM@@@@@@@@MMpO| j@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="43.39" y="111">@@@@@@@@@@@@@@@@@@a  jOaM@@@@@@@@M|vJv;@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="43.39" y="122">@@@@@@@@@@@@@@@@@@@ ^;;;^_vM@@MO|}_||J^@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="43.39" y="133">@@@@@@@@@@@@@@@@@@@ ^;;^^^^}ap;  ^_JJO_p@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="43.39" y="144">@@@@@@@@@@@@@@@@@@_ &gt;j||jvvJMaJvjjjMpJ|@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="43.39" y="155">@@@@@@@@@@@@@@@@@v| ;OM@@Mpp@@aM@@MMpvO@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="43.39" y="166">@@@@@@@@@@@@@@@@@@}^^JM@@MOa@@MM@@MapJ@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="43.39" y="177">@@@@@@@@@@@@@@@@@@@} |JOOv_^;&gt;&gt;vapaOO@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="43.39" y="188">@@@@@@@@@@@@@@@@@@@@@&gt;||}vJppOJvj|jvJ@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="43.39" y="199">@@@@@@@@@@@@@@@@@@@@@&gt;_vJ|jOpO}}JOvj@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="43.39" y="210">@@@@@@@@@@@@@@@@@@@@@ ^&gt;jvj||||JOv|j@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="43.39" y="221">@@@@@@@@@@@@@@@@@@@@@   &gt;JpaMappv_&gt;a@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="43.39" y="232">@@@@@@@@@@@@@@@@@@@@}&gt;    ;_|j|&gt;^ _j@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="43.39" y="243">@@@@@@@@@@@@@@@@@@p  j|^        ;|v_ a@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="43.39" y="254">@@@@@@@@@@@@@@@@j    JJv_^    ^_vJJ&gt;   v@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="43.39" y="265">@@@@@@@@@@@@M^       |OppOv}}}vOpOJ       ^j@@@@@@@@@@@@@@</tspan>
+      <tspan x="43.39" y="276">@@@@@@@@@}            ^paMapppaaap^             v@@@@@@@@@</tspan>
+      <tspan x="43.39" y="287">@@@@@@                 ^MM@@@MMaa                    @@@@@</tspan>
+      <tspan x="43.39" y="298">@@@@@                    J@J@@@^                      v@@@</tspan>
+      <tspan x="43.39" y="309">@@@@                       aa@^                        J@@</tspan>
+      <tspan x="43.39" y="320">@@@                         ^                           @@</tspan>
+      <tspan x="43.39" y="331">@@@                                                     &gt;@</tspan>
+      <tspan x="43.39" y="342">@@_                                                      @</tspan>
+      <tspan x="43.39" y="353">@@                                                       @</tspan>
+      <tspan x="43.39" y="364">@@                                                       M</tspan>
+      <tspan x="43.39" y="375">@@                                    it-ahmadi          M</tspan>
+      <tspan x="43.39" y="386">@@                                                       @</tspan>
+      <tspan x="43.39" y="397">@@                                                       j</tspan>
+      <tspan x="43.39" y="408">@@                                                       ^</tspan>
+      <tspan x="43.39" y="419">@@</tspan>
+      <tspan x="43.39" y="430">@J^_vppOv^</tspan>
+      <tspan x="43.39" y="441">@@|JOaaMapO</tspan>
+      <tspan x="43.39" y="452">@@}vJppppOJ^                                 ^_vOpppOv_^ _</tspan>
+      <tspan x="43.39" y="463">@@&gt;jvOOOJvv}|jJOO                            _||jJppapOJj@</tspan>
+      <tspan x="43.39" y="474">@@&gt;|vOJJvj|_|vOJOaaappppOJJJvj|}|}||      ^;&gt;}|vJOppOJv|_@</tspan>
+      <tspan x="43.39" y="485">@@^_jvJJJpOv|vj|_}aapOOOOOOOJOOJJOp|jjvJJJJJppppOOOOJvv|_@</tspan>
+      <tspan x="43.39" y="496">@@ &gt;|vjjvJJJJOJJvj&gt;j|JJJJvvvvjvvvvJJOJvOOOOOJJJJvJvvjvj}_@</tspan>
+      <tspan x="43.39" y="507">@@}^_Jvj|||j|}|jjJj^  ^&gt;}}}__&gt;&gt;__&gt;JOJvjvvvJvvvvvvvvvjvj}p@</tspan>
+      <tspan x="43.39" y="518">@@@ ^_}Jv|}}_&gt;}j|j|j}&gt;^    ^;&gt;;&gt;;;_}__}}}}||jvvJOvvvvvj&gt;@@</tspan>
+      <tspan x="43.39" y="529">@@@@^   }_&gt;;;^^^;;;;jjvvv}&gt;     ^;;;;;&gt;_&gt;&gt;__}||jOJJJJv_v@@</tspan>
+      <tspan x="43.39" y="540">@@@@@@v             &gt;&gt;&gt;&gt;_;&gt;&gt;&gt;^   ;;^^^^;&gt;&gt;&gt;;^^^j||||_&gt;;@@@</tspan>
+      <tspan x="43.39" y="551">@@@@@@v                                       ^^^^^^^^a@@@</tspan>
+      <tspan x="43.39" y="562">@@@@@@&gt;                                           ;;O@@@@@</tspan>
+      <tspan x="43.39" y="573">@@@@@@&gt;                                        v@@@@@@@@@@</tspan>
+      <tspan x="54.74" y="584">@@@@&gt;                                        v@@@@@@@@@@</tspan>
+      <tspan x="310.21" y="595">v@@@@@@@@@@</tspan>
+      <tspan x="310.21" y="606">|@@@@@@@@@@</tspan>
+      </text>
+    </g>
+    <g id="frame8" class="frame" style="animation-name: fr8">
+      <text x="15.0" y="20" fill="#c9d1d9" font-size="9.5px">
+      <tspan x="168.28" y="23">@@@@@@@@@   J@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="122.87" y="34">@@@@@@@@J              v@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="77.45" y="45">@@@@@@@@@@@@@@@@                ^@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="49.06" y="56">@@@@@@@@@@@@@@@@@@@@                  &gt;@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="49.06" y="67">@@@@@@@@@@@@@@@@@@@            MaO|    @@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="49.06" y="78">@@@@@@@@@@@@@@@@@@   vOpMMMM@@M@Mapv   @@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="49.06" y="89">@@@@@@@@@@@@@@@@@v  ;JpaMM@@@@@@MaaO^ ^@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="49.06" y="100">@@@@@@@@@@@@@@@@@v  ;OaM@@@@@@@@MMpO| j@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="49.06" y="111">@@@@@@@@@@@@@@@@@a  _OaM@@@@@@@@}|vJv;@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="49.06" y="122">@@@@@@@@@@@@@@@@@@ ^&gt;;;^_vM@@MO|^_||J^@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="49.06" y="133">@@@@@@@@@@@@@@@@@@ ^;;^^^^}ap;  ^jJJO_p@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="49.06" y="144">@@@@@@@@@@@@@@@@@v &gt;|||jvvJMaJvjjMMpJ|@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="49.06" y="155">@@@@@@@@@@@@@@@@v_ ;|M@@Mpp@@aM@@MapvO@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="49.06" y="166">@@@@@@@@@@@@@@@@O}^^}M@@MOa@@MM@@MOOJ@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="49.06" y="177">@@@@@@@@@@@@@@@@@@} &gt;JOOv_^;&gt;&gt;vapaOJ@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="49.06" y="188">@@@@@@@@@@@@@@@@@@@@;||}vJppOJvj|jvJ@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="49.06" y="199">@@@@@@@@@@@@@@@@@@@@&gt;_vJ|jOpO}}JOvj@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="49.06" y="210">@@@@@@@@@@@@@@@@@@@@}^&gt;jvj||||JOv|j@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="49.06" y="221">@@@@@@@@@@@@@@@@@@@@|  &gt;JpaMappv_&gt;a@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="49.06" y="232">@@@@@@@@@@@@@@@@@@@}&gt;    ;_|j|&gt;^ _j@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="49.06" y="243">@@@@@@@@@@@@@@@@@p  _|^        ;|v_ a@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="49.06" y="254">@@@@@@@@@@@@@@@j    _Jv_^    ^_vJJ&gt;   v@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="49.06" y="265">@@@@@@@@@@@M^        OppOv}}}vOpOJ       ^j@@@@@@@@@@@@@@</tspan>
+      <tspan x="49.06" y="276">@@@@@@@@@}           ^paMapppaaap^             v@@@@@@@@@</tspan>
+      <tspan x="49.06" y="287">@@@@@@                ^MM@@@MMaa                   @@@@@@</tspan>
+      <tspan x="49.06" y="298">@@@@                    J@J@@@^                      v@@@</tspan>
+      <tspan x="49.06" y="309">@@@@                      aa@^                        J@@</tspan>
+      <tspan x="49.06" y="320">@@@                        ^                           @@</tspan>
+      <tspan x="49.06" y="331">@@@                                                    &gt;@</tspan>
+      <tspan x="49.06" y="342">@@_                                                     @</tspan>
+      <tspan x="49.06" y="353">@@                                                      @</tspan>
+      <tspan x="49.06" y="364">@p                                                      @</tspan>
+      <tspan x="49.06" y="375">@@                                   it-ahmadi          M</tspan>
+      <tspan x="49.06" y="386">@v                                          di          @</tspan>
+      <tspan x="49.06" y="397">@|                                                      j</tspan>
+      <tspan x="49.06" y="408">@                                                       ^</tspan>
+      <tspan x="49.06" y="419">@</tspan>
+      <tspan x="49.06" y="430">@ ^_Oppv_^</tspan>
+      <tspan x="49.06" y="441">@^|JpaaaapO</tspan>
+      <tspan x="49.06" y="452">@^}vOppppOJ                                 ^_vOppOvv_^</tspan>
+      <tspan x="49.06" y="463">@ &gt;jJOOJJvv|jJJOp                           _||jJpappO^ _</tspan>
+      <tspan x="49.06" y="474">@;;}vOJvvj||vJOOaaappppOJJJvj|}|}|       ^;&gt;}|vJOpOppOJj@</tspan>
+      <tspan x="49.06" y="485">@p^_vvJJOpO|vjj_}|appOOOOOOJOOJJO||jjvJJJJJppppOOOOJJv|_@</tspan>
+      <tspan x="49.06" y="496">@@ &gt;vJvvvJJJOJJvj&gt;^|vJJJvvvvjvvvvpJOJvOOOOOJJJJvOOJvvj}_@</tspan>
+      <tspan x="49.06" y="507">@@}^jJJv||||}j|jJj}  ^&gt;}}}__&gt;&gt;__vJOJvjvvvJvvvvvvJvjvvj}p@</tspan>
+      <tspan x="49.06" y="518">@@@ ;_}}_|}_&gt;&gt;}|j|jj_^    ^;&gt;;&gt;;&gt;_}__}}}}||jvvvvvvvvvj&gt;@@</tspan>
+      <tspan x="49.06" y="529">@@@@     _&gt;;^^^;;;;&gt;vvvv}&gt;     ;;;;;;&gt;_&gt;&gt;__}vvJOJJJvv_v@@</tspan>
+      <tspan x="49.06" y="540">@@@@@@v             &gt;&gt;&gt;_;&gt;&gt;&gt;^  ^;;^^^^;&gt;&gt;&gt;;}||j|||_&gt;&gt;;@@@</tspan>
+      <tspan x="49.06" y="551">@@@@@@v                                   ;^^^^^^^^^^a@@@</tspan>
+      <tspan x="49.06" y="562">@@@@@@&gt;                                          ;O@@@@@@</tspan>
+      <tspan x="49.06" y="573">@@@@@@&gt;                                       v@@@@@@@@@@</tspan>
+      <tspan x="77.45" y="584">@&gt;                                       v@@@@@@@@@@</tspan>
+      <tspan x="310.21" y="595">v@@@@@@@@@@</tspan>
+      <tspan x="310.21" y="606">|@@@@@@@@@@</tspan>
+      </text>
+    </g>
+    <g id="frame9" class="frame" style="animation-name: fr9">
+      <text x="15.0" y="20" fill="#c9d1d9" font-size="9.5px">
+      <tspan x="15.0" y="23">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="34">@@@@@@@@@@@@@@@@@@@@@@@@@@@J           J@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="45">@@@@@@@@@@@@@@@@@@@@@@@@@                 v@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="56">@@@@@@@@@@@@@@@@@@@@@@@@                   ^@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="67">@@@@@@@@@@@@@@@@@@@@@@@                     &gt;@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="78">@@@@@@@@@@@@@@@@@@@@@@v   }vOpMMMM@@MMaO|    @@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="89">@@@@@@@@@@@@@@@@@@@@@@v  ;jJpaMM@@@@@@Mapv   @@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="100">@@@@@@@@@@@@@@@@@@@@@@a  ;jOaM@@@@@@@@MaaO^ ^@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="111">@@@@@@@@@@@@@@@@@@@@@@@  _jOaM@@@@@@@@MMpO| j@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="122">@@@@@@@@@@@@@@@@@@@@@@@ ^&gt;;;;^_vM@@MO|}|vJv;@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="133">@@@@@@@@@@@@@@@@@@@@@@v ^;;;^^^^}ap;  ^_||J^@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="144">@@@@@@@@@@@@@@@@@@@@@v_ &gt;|j||jvvJMaJvjjjJJO_p@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="155">@@@@@@@@@@@@@@@@@@@@@O| ;|OM@@Mpp@@aM@@MMpJ|@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="166">@@@@@@@@@@@@@@@@@@@@@@}^^}JM@@MOa@@MM@@MapvO@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="177">@@@@@@@@@@@@@@@@@@@@@@@} &gt;|JOOv_^;&gt;&gt;vapaOOJ@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="188">@@@@@@@@@@@@@@@@@@@@@@@@@;&gt;||}vJppOJvj|jvJ@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="199">@@@@@@@@@@@@@@@@@@@@@@@@@&gt;&gt;_vJ|jOpO}}JOvj@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="210">@@@@@@@@@@@@@@@@@@@@@@@@@} ^&gt;jvj||||JOv|j@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="221">@@@@@@@@@@@@@@@@@@@@@@@@@|   &gt;JpaMappv_&gt;a@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="232">@@@@@@@@@@@@@@@@@@@@@@@@}&gt;&gt;    ;_|j|&gt;^ _j@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="243">@@@@@@@@@@@@@@@@@@@@@@p  _j|^        ;|v_ a@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="254">@@@@@@@@@@@@@@@@@@@@j    _JJv_^    ^_vJJ&gt;   v@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="265">@@@@@@@@@@@@@@@M^         |OppOv}}}vOpOJ       ^j@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="276">@@@@@@@@@@@@}              ^paMapppaaap^             v@@@@@@@@</tspan>
+      <tspan x="15.0" y="287">@@@@@@@@                    ^MM@@@MMaa                   @@@@@</tspan>
+      <tspan x="15.0" y="298">@@@@@@                        J@J@@@^                     v@@@</tspan>
+      <tspan x="15.0" y="309">@@@@@                           aa@^                       J@@</tspan>
+      <tspan x="15.0" y="320">@@@@                             ^                          @@</tspan>
+      <tspan x="15.0" y="331">@@@@                                                        &gt;@</tspan>
+      <tspan x="15.0" y="342">@@@_                                                         @</tspan>
+      <tspan x="15.0" y="353">@@@                                                          @</tspan>
+      <tspan x="15.0" y="364">@@M                                                          @</tspan>
+      <tspan x="15.0" y="375">@@p                                        it-ahmadi         @</tspan>
+      <tspan x="15.0" y="386">@@@                                                          @</tspan>
+      <tspan x="15.0" y="397">@@v                                                          @</tspan>
+      <tspan x="15.0" y="408">@@|                                                          @</tspan>
+      <tspan x="15.0" y="419">@@                                                           @</tspan>
+      <tspan x="15.0" y="430">@@                                                           O</tspan>
+      <tspan x="15.0" y="441">@J ^_vOppOv_^                                     ^_vOppOv_^ @</tspan>
+      <tspan x="15.0" y="452">@@^|JOpaaMaapO                                    _||jJpapOJj@</tspan>
+      <tspan x="15.0" y="463">@@^}vJOpppppOJ^                                ^;&gt;}|vJOpOJv|_@</tspan>
+      <tspan x="15.0" y="474">@@ &gt;jvJOOOJJvv}|jJJOOpaapppppOJJJvj|}|}||jjvJJJJJppppOOOJvj}_@</tspan>
+      <tspan x="15.0" y="485">@@ &gt;|vvOJJvvj|_|vJOJOaaappOOOOOOOJOOJJOpJOJvOOOOOJJJJvJvjvj}p@</tspan>
+      <tspan x="15.0" y="496">@@;;}jvvJJJOpOv|vjj|_}|j|vJJJJvvvvjvvvvJOJvjvvvJvvvvvvvvvvj&gt;@@</tspan>
+      <tspan x="15.0" y="507">@@p^_jvvjjvvJJJJOJJJvj&gt;^   ^&gt;}}}__&gt;&gt;__&gt;_}__}}}}||jvvJOJJJv_v@@</tspan>
+      <tspan x="15.0" y="518">@@@ &gt;|vJvj||||j|}j|jjJj}}_&gt;^    ^;&gt;;&gt;;;;;;;&gt;_&gt;&gt;__}||j|||_&gt;;@@@</tspan>
+      <tspan x="15.0" y="529">@@@}^_jJJJvj|}}_&gt;&gt;}j|j|jjvjvvv}&gt;     ^;;^^^^;&gt;&gt;&gt;;^^^^^^^^^a@@@</tspan>
+      <tspan x="15.0" y="540">@@@@ ^;_}_}__&gt;;;^^^^;;;;&gt;&gt;&gt;&gt;&gt;_;&gt;&gt;&gt;^                    ;O@@@@@</tspan>
+      <tspan x="15.0" y="551">@@@@@^                                              v@@@@@@@@@</tspan>
+      <tspan x="15.0" y="562">@@@@@@@@v                                           v@@@@@@@@@</tspan>
+      <tspan x="15.0" y="573">@@@@@@@@v                                           v@@@@@@@@@</tspan>
+      <tspan x="15.0" y="584">@@@@@@@@&gt;                                           |@@@@@@@@@</tspan>
+      <tspan x="15.0" y="595">@@@@@@@@&gt;                                           |@@@@@@@@@</tspan>
+      <tspan x="15.0" y="606">@@@@@@@@&gt;                                           |@@@@@@@@@</tspan>
+      </text>
+    </g>
+    <g id="frame10" class="frame" style="animation-name: fr10">
+      <text x="15.0" y="20" fill="#c9d1d9" font-size="9.5px">
+      <tspan x="15.0" y="23">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="34">@@@@@@@@@@@@@@@@@@@@@@@@@@@J           J@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="45">@@@@@@@@@@@@@@@@@@@@@@@@@                 v@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="56">@@@@@@@@@@@@@@@@@@@@@@@@                   ^@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="67">@@@@@@@@@@@@@@@@@@@@@@@                     &gt;@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="78">@@@@@@@@@@@@@@@@@@@@@@v   }vOpMMMM@@MMaO|    @@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="89">@@@@@@@@@@@@@@@@@@@@@@v  ;jJpaMM@@@@@@Mapv   @@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="100">@@@@@@@@@@@@@@@@@@@@@@a  ;jOaM@@@@@@@@MaaO^ ^@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="111">@@@@@@@@@@@@@@@@@@@@@@@  _jOaM@@@@@@@@MMpO| j@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="122">@@@@@@@@@@@@@@@@@@@@@@@ ^&gt;;;;^_vM@@MO|}|vJv;@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="133">@@@@@@@@@@@@@@@@@@@@@@v ^;;;^^^^}ap;  ^_||J^@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="144">@@@@@@@@@@@@@@@@@@@@@v_ &gt;|j||jvvJMaJvjjjJJO_p@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="155">@@@@@@@@@@@@@@@@@@@@@O| ;|OM@@Mpp@@aM@@MMpJ|@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="166">@@@@@@@@@@@@@@@@@@@@@@}^^}JM@@MOa@@MM@@MapvO@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="177">@@@@@@@@@@@@@@@@@@@@@@@} &gt;|JOOv_^;&gt;&gt;vapaOOJ@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="188">@@@@@@@@@@@@@@@@@@@@@@@@@;&gt;||}vJppOJvj|jvJ@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="199">@@@@@@@@@@@@@@@@@@@@@@@@@&gt;&gt;_vJ|jOpO}}JOvj@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="210">@@@@@@@@@@@@@@@@@@@@@@@@@} ^&gt;jvj||||JOv|j@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="221">@@@@@@@@@@@@@@@@@@@@@@@@@|   &gt;JpaMappv_&gt;a@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="232">@@@@@@@@@@@@@@@@@@@@@@@@}&gt;&gt;    ;_|j|&gt;^ _j@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="243">@@@@@@@@@@@@@@@@@@@@@@p  _j|^        ;|v_ a@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="254">@@@@@@@@@@@@@@@@@@@@j    _JJv_^    ^_vJJ&gt;   v@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="265">@@@@@@@@@@@@@@@M^         |OppOv}}}vOpOJ       ^j@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="276">@@@@@@@@@@@@}              ^paMapppaaap^            v@@@@@@@@@</tspan>
+      <tspan x="15.0" y="287">@@@@@@@@                    ^MM@@@MMaa                  @@@@@@</tspan>
+      <tspan x="15.0" y="298">@@@@@                         J@J@@@^                    v@@@@</tspan>
+      <tspan x="15.0" y="309">@@@@                            aa@^                      J@@@</tspan>
+      <tspan x="15.0" y="320">@@@                              ^                         @@@</tspan>
+      <tspan x="15.0" y="331">@@@                                                        &gt;@@</tspan>
+      <tspan x="15.0" y="342">@@_                                                         @@</tspan>
+      <tspan x="15.0" y="353">@@                                                          @@</tspan>
+      <tspan x="15.0" y="364">@M                                                          M@</tspan>
+      <tspan x="15.0" y="375">@p                                         it-ahmad         @@</tspan>
+      <tspan x="15.0" y="386">@@                                                          j@</tspan>
+      <tspan x="15.0" y="397">@v                                                          ^@</tspan>
+      <tspan x="15.0" y="408">@|                                                           @</tspan>
+      <tspan x="15.0" y="419">@                                                            @</tspan>
+      <tspan x="15.0" y="430">@                                                            O</tspan>
+      <tspan x="15.0" y="441">J ^_vOpppOv_^                                     ^vOppOv_^ _@</tspan>
+      <tspan x="15.0" y="452">@^|JOpaaaMaapO                                    _|jJpapOJj@@</tspan>
+      <tspan x="15.0" y="463">@^}vJOppppppOJ^                                ^;&gt;}vJOpOJv|_@@</tspan>
+      <tspan x="15.0" y="474">@ &gt;jvJOOOOJJvv}|jJJOOpaapppppOJJJvj|}|}||jjvJJJJJpppOOOJvj}_@@</tspan>
+      <tspan x="15.0" y="485">@ &gt;|vvOOJJvvj|_|vJOJOaaappOOOOOOOJOOJJOpJOJvOOOOOJJJvJvjvj}p@@</tspan>
+      <tspan x="15.0" y="496">@ ;}jvvvJJJOpOv|vjj|_}|j|vJJJJvvvvjvvvvJOJvjvvvJvvvvvvvvvj&gt;@@@</tspan>
+      <tspan x="15.0" y="507">@;;}jvvvjjvvJJJJOJJJvj&gt;^   ^&gt;}}}__&gt;&gt;__&gt;_}__}}}}||jvJOJJJv_@@@@</tspan>
+      <tspan x="15.0" y="518">@p^_jvJJvj||||j|}j|jjJj}}_&gt;^    ^;&gt;;&gt;;;;;;;&gt;_&gt;&gt;__}|j|||_&gt;a@@@@</tspan>
+      <tspan x="15.0" y="529">@@ &gt;|vJJJJvj|}}_&gt;&gt;}j|j|jjvjvvv}&gt;     ^;;^^^^;&gt;&gt;&gt;;^^^^^^O@@@@@@</tspan>
+      <tspan x="15.0" y="540">@@}^_jJJ}_}__&gt;;;^^^^;;;;&gt;&gt;&gt;&gt;&gt;_;&gt;&gt;&gt;^                   @@@@@@@@</tspan>
+      <tspan x="15.0" y="551">@@@ ^;__}                                          v@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="562">@@@@^                                              v@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="573">@@@@@@@@v                                          |@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="584">@@@@@@@@v                                          |@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="595">@@@@@@@@&gt;                                          |@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="606">@@@@@@@@&gt;</tspan>
+      </text>
+    </g>
+    <g id="frame11" class="frame" style="animation-name: fr11">
+      <text x="15.0" y="20" fill="#c9d1d9" font-size="9.5px">
+      <tspan x="15.0" y="23">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="34">@@@@@@@@@@@@@@@@@@@@@@@@@@@J           J@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="45">@@@@@@@@@@@@@@@@@@@@@@@@@                 v@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="56">@@@@@@@@@@@@@@@@@@@@@@@@                   ^@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="67">@@@@@@@@@@@@@@@@@@@@@@@                     &gt;@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="78">@@@@@@@@@@@@@@@@@@@@@@v   }vOpMMMM@@MMaO|    @@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="89">@@@@@@@@@@@@@@@@@@@@@@v  ;jJpaMM@@@@@@Mapv   @@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="100">@@@@@@@@@@@@@@@@@@@@@@a  ;jOaM@@@@@@@@MaaO^ ^@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="111">@@@@@@@@@@@@@@@@@@@@@@@  _jOaM@@@@@@@@MMpO| j@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="122">@@@@@@@@@@@@@@@@@@@@@@@ ^&gt;;;;^_vM@@MO|}|vJv;@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="133">@@@@@@@@@@@@@@@@@@@@@@v ^;;;^^^^}ap;  ^_||J^@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="144">@@@@@@@@@@@@@@@@@@@@@v_ &gt;|j||jvvJMaJvjjjJJO_p@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="155">@@@@@@@@@@@@@@@@@@@@@O| ;|OM@@Mpp@@aM@@MMpJ|@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="166">@@@@@@@@@@@@@@@@@@@@@@}^^}JM@@MOa@@MM@@MapvO@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="177">@@@@@@@@@@@@@@@@@@@@@@@} &gt;|JOOv_^;&gt;&gt;vapaOOJ@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="188">@@@@@@@@@@@@@@@@@@@@@@@@@;&gt;||}vJppOJvj|jvJ@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="199">@@@@@@@@@@@@@@@@@@@@@@@@@&gt;&gt;_vJ|jOpO}}JOvj@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="210">@@@@@@@@@@@@@@@@@@@@@@@@@} ^&gt;jvj||||JOv|j@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="221">@@@@@@@@@@@@@@@@@@@@@@@@@|   &gt;JpaMappv_&gt;a@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="232">@@@@@@@@@@@@@@@@@@@@@@@@}&gt;&gt;    ;_|j|&gt;^ _j@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="243">@@@@@@@@@@@@@@@@@@@@@@p  _j|^        ;|v_ a@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="254">@@@@@@@@@@@@@@@@@@@@j    _JJv_^    ^_vJJ&gt;   v@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="265">@@@@@@@@@@@@@@@M^         |OppOv}}}vOpOJ      ^j@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="276">@@@@@@@@@@@@}              ^paMapppaaap^            v@@@@@@@@</tspan>
+      <tspan x="15.0" y="287">@@@@@@@                     ^MM@@@MMaa                  @@@@@</tspan>
+      <tspan x="15.0" y="298">@@@@@                         J@J@@@^                    v@@@</tspan>
+      <tspan x="15.0" y="309">@@@@                            aa@^                      @@@</tspan>
+      <tspan x="15.0" y="320">@@@                              ^                        @@@</tspan>
+      <tspan x="15.0" y="331">@@@                                                       &gt;@@</tspan>
+      <tspan x="15.0" y="342">@@_                                                        @@</tspan>
+      <tspan x="15.0" y="353">@@                                                         @@</tspan>
+      <tspan x="15.0" y="364">@M                                                         M@</tspan>
+      <tspan x="15.0" y="375">@p                                         it-hmadi        @@</tspan>
+      <tspan x="15.0" y="386">@@                                                         j@</tspan>
+      <tspan x="15.0" y="397">@v                                                         ^@</tspan>
+      <tspan x="15.0" y="408">@|                                                          @</tspan>
+      <tspan x="15.0" y="419">@                                                           @</tspan>
+      <tspan x="15.0" y="430">@                                                           @</tspan>
+      <tspan x="15.0" y="441">@  _vOppOOv_^                                    ^_vOppOv_j@@</tspan>
+      <tspan x="15.0" y="452">J ^_vpaaMMaapO                                   _||jJpaJv_@@</tspan>
+      <tspan x="15.0" y="463">@^|JOpapppppOJ^                               ^;&gt;}|vJOOJvj_@@</tspan>
+      <tspan x="15.0" y="474">@^}vJOpppOJJvv}|jJJOOpaapppppOJJJvj|}|}||jjvJJJJppppOJvjvjp@@</tspan>
+      <tspan x="15.0" y="485">@ &gt;jvJOOOOvvj|_|vJOJOaaappOOOOOOOJOOJJOpJOJvOOOOJJJvvvvvvj@@@</tspan>
+      <tspan x="15.0" y="496">@ &gt;|vvOJJJvvpOv|vjj|_}|j|vJJJJvvvvjvvvvJOJvjvvJvvvvJOJJJv_@@@</tspan>
+      <tspan x="15.0" y="507">@;;}jvvJJJJOpJJJOJJJvj&gt;^   ^&gt;}}}__&gt;&gt;__&gt;_}__}}}||j||j|||_&gt;;@@@</tspan>
+      <tspan x="15.0" y="518">@p^_jvvjjjvvJJj|}j|jjJj}}_&gt;^    ^;&gt;;&gt;;;;;;;&gt;_&gt;__^^^^^^^^^a@@@</tspan>
+      <tspan x="15.0" y="529">@@ &gt;|vJvjj||||j_&gt;&gt;}j|j|jjvjvvv}&gt;     ^;;^^^^;&gt;&gt;       ;O@@@@@</tspan>
+      <tspan x="15.0" y="540">@@}^_jJJJJvj|}}_^^^^;;;;&gt;&gt;&gt;&gt;&gt;_;&gt;&gt;&gt;^                v@@@@@@@@@</tspan>
+      <tspan x="15.0" y="551">@@@ ^;_}__}__&gt;;;                                   v@@@@@@@@@</tspan>
+      <tspan x="15.0" y="562">@@@@^                                              v@@@@@@@@@</tspan>
+      <tspan x="15.0" y="573">@@@@@@@v                                           |@@@@@@@@@</tspan>
+      <tspan x="15.0" y="584">@@@@@@@v                                           |@@@@@@@@@</tspan>
+      <tspan x="15.0" y="595">@@@@@@@&gt;                                           |@@@@@@@@@</tspan>
+      <tspan x="15.0" y="606">@@@@@@@&gt;</tspan>
+      </text>
+    </g>
+    <g id="frame12" class="frame" style="animation-name: fr12">
+      <text x="15.0" y="20" fill="#c9d1d9" font-size="9.5px">
+      <tspan x="15.0" y="23">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="34">@@@@@@@@@@@@@@@@@@@@@@@@@@@J           J@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="45">@@@@@@@@@@@@@@@@@@@@@@@@@                @@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="56">@@@@@@@@@@@@@@@@@@@@@@@@                  @@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="67">@@@@@@@@@@@@@@@@@@@@@@@                   ^@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="78">@@@@@@@@@@@@@@@@@@@@@@v   }vOpMMMM@@MMaO|  &gt;@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="89">@@@@@@@@@@@@@@@@@@@@@@v  ;jJpaMM@@@@@@Mapv  @@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="100">@@@@@@@@@@@@@@@@@@@@@@a  ;jOaM@@@@@@@@MaaO  @@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="111">@@@@@@@@@@@@@@@@@@@@@@@  _jOaM@@@@@@@@MMpO j@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="122">@@@@@@@@@@@@@@@@@@@@@@@ ^&gt;;;;^_vM@@MO|}|vJ;@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="133">@@@@@@@@@@@@@@@@@@@@@@v ^;;;^^^^}ap;  ^_||^@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="144">@@@@@@@@@@@@@@@@@@@@@v_ &gt;|j||jvvJMaJvjjjJJ_p@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="155">@@@@@@@@@@@@@@@@@@@@@O| ;|OM@@Mpp@@aM@@MMp|@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="166">@@@@@@@@@@@@@@@@@@@@@@}^^}JM@@MOa@@MM@@MapO@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="177">@@@@@@@@@@@@@@@@@@@@@@@} &gt;|JOOv_^;&gt;&gt;vapaOO@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="188">@@@@@@@@@@@@@@@@@@@@@@@@@;&gt;||}vJppOJvj|jvJ@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="199">@@@@@@@@@@@@@@@@@@@@@@@@@&gt;&gt;_vJ|jOpO}}JOvj@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="210">@@@@@@@@@@@@@@@@@@@@@@@@@} ^&gt;jvj||||JOv|j@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="221">@@@@@@@@@@@@@@@@@@@@@@@@@|   &gt;JpaMappv_&gt;a@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="232">@@@@@@@@@@@@@@@@@@@@@@@@}&gt;&gt;    ;_|j|&gt;^ _j@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="243">@@@@@@@@@@@@@@@@@@@@@@p  _j|^        ;|v_ @@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="254">@@@@@@@@@@@@@@@@@@@@j    _JJv_^    ^_vJJ&gt;  v@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="265">@@@@@@@@@@@@@@@M^         |OppOv}}}vOpOJ      ^j@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="276">@@@@@@@@@@@@}              ^paMapppaaap^            v@@@@@@@</tspan>
+      <tspan x="15.0" y="287">@@@@@@@                     ^MM@@@MMaa                 @@@@@</tspan>
+      <tspan x="15.0" y="298">@@@@@                         J@J@@@^                   v@@@</tspan>
+      <tspan x="15.0" y="309">@@@@                            aa@^                     J@@</tspan>
+      <tspan x="15.0" y="320">@@@                              ^                        @@</tspan>
+      <tspan x="15.0" y="331">@@@                                                       &gt;@</tspan>
+      <tspan x="15.0" y="342">@@_                                                        @</tspan>
+      <tspan x="15.0" y="353">@@                                                         @</tspan>
+      <tspan x="15.0" y="364">@M                                                         M</tspan>
+      <tspan x="15.0" y="375">@p                                        it-ahmadi        @</tspan>
+      <tspan x="15.0" y="386">@@                                                         j</tspan>
+      <tspan x="15.0" y="397">@v                                                         ^</tspan>
+      <tspan x="15.0" y="408">@v</tspan>
+      <tspan x="15.0" y="419">@|</tspan>
+      <tspan x="15.0" y="430">@                                                    pOv_^ _</tspan>
+      <tspan x="15.0" y="441">@         v_^                                    ^_|jpapOJj@</tspan>
+      <tspan x="15.0" y="452">J ^_vOppOvv_pO                                   _|vJpOJv|_@</tspan>
+      <tspan x="15.0" y="463">@^|JOpaaMaaapJ^                               ^;ppppOOJvj}_@</tspan>
+      <tspan x="15.0" y="474">@^}vJOppppppOJ^|jJJOOpaapppppOJJJvj|}|}||jvJJJJOJJJJvvjvj}p@</tspan>
+      <tspan x="15.0" y="485">@ &gt;jvJOOOJJJvv}|vJOJOaaappOOOOOOOJOOJJOpJOvOOOJvvvvvvvvvj&gt;@@</tspan>
+      <tspan x="15.0" y="496">@ &gt;|vvOJJvvvj|_|vjj|_}|j|vJJJJvvvvjvvvvJOJjvv}||jvvJOJJv_v@@</tspan>
+      <tspan x="15.0" y="507">@;;}jvvJJJJOpOv|vjJJvj&gt;^   ^&gt;}}}__&gt;&gt;__&gt;_}_}}}&gt;__}||j||_&gt;;@@@</tspan>
+      <tspan x="15.0" y="518">@p^_jvvjjvvvJJJJOJ|jjJj}}_&gt;^    ^;&gt;;&gt;;;;;;&gt;_&gt;&gt;&gt;;^^^^^^^^a@@@</tspan>
+      <tspan x="15.0" y="529">@@ &gt;|vJvj|||||j|}j|j|j|jjvjvvv}&gt;     ^;;^^^          ;O@@@@@</tspan>
+      <tspan x="15.0" y="540">@@}^_jJJJvvj|}}_&gt;&gt;}j;;;;&gt;&gt;&gt;&gt;&gt;_;&gt;&gt;&gt;^                v@@@@@@@@</tspan>
+      <tspan x="15.0" y="551">@@@ ^;_}_}}__&gt;;;^^^^                               v@@@@@@@@</tspan>
+      <tspan x="15.0" y="562">@@@@^                                              v@@@@@@@@</tspan>
+      <tspan x="15.0" y="573">@@@@@@@v                                           |@@@@@@@@</tspan>
+      <tspan x="15.0" y="584">@@@@@@@v                                           |@@@@@@@@</tspan>
+      <tspan x="15.0" y="595">@@@@@@@&gt;                                           |@@@@@@</tspan>
+      <tspan x="15.0" y="606">@@@@@@@&gt;</tspan>
+      </text>
+    </g>
+    <g id="frame13" class="frame" style="animation-name: fr13">
+      <text x="15.0" y="20" fill="#c9d1d9" font-size="9.5px">
+      <tspan x="15.0" y="23">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="34">@@@@@@@@@@@@@@@@@@@@@@@@@@@J           @@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="45">@@@@@@@@@@@@@@@@@@@@@@@@@              J@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="56">@@@@@@@@@@@@@@@@@@@@@@@@                 v@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="67">@@@@@@@@@@@@@@@@@@@@@@v                   ^@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="78">@@@@@@@@@@@@@@@@@@@@@@v   }vOpMMMM@@MMaO   &gt;@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="89">@@@@@@@@@@@@@@@@@@@@@@v  ;jJpaMM@@@@@@Ma    @@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="100">@@@@@@@@@@@@@@@@@@@@@@a  ;jOaM@@@@@@@@MaO   @@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="111">@@@@@@@@@@@@@@@@@@@@@@@  _jOaM@@@@@@@@MMO^ ^@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="122">@@@@@@@@@@@@@@@@@@@@@@@ ^&gt;;;;^_vM@@MO|}|Jv j@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="133">@@@@@@@@@@@@@@@@@@@@@@v ^;;;^^^^}ap;  ^_|J;@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="144">@@@@@@@@@@@@@@@@@@@@@v_ &gt;|j||jvvJMaJvjjjJO_@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="155">@@@@@@@@@@@@@@@@@@@@@O| ;|OM@@Mpp@@aM@@MpJ|@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="166">@@@@@@@@@@@@@@@@@@@@@@}^^}JM@@MOa@@MM@@MpvO@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="177">@@@@@@@@@@@@@@@@@@@@@@@} &gt;|JOOv_^;&gt;&gt;vapaOJ@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="188">@@@@@@@@@@@@@@@@@@@@@@@@@;&gt;||}vJppOJvj|jJ@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="199">@@@@@@@@@@@@@@@@@@@@@@@@@&gt;&gt;_vJ|jOpO}}JOv@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="210">@@@@@@@@@@@@@@@@@@@@@@@@@} ^&gt;jvj||||JOv|@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="221">@@@@@@@@@@@@@@@@@@@@@@@@@|   &gt;JpaMappv_&gt;@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="232">@@@@@@@@@@@@@@@@@@@@@@@@}&gt;&gt;    ;_|j|&gt;^ _@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="243">@@@@@@@@@@@@@@@@@@@@@@p  _j|^        ;|v a@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="254">@@@@@@@@@@@@@@@@@@@@j    _JJv_^    ^_vJJ   v@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="265">@@@@@@@@@@@@@@@M^         |OppOv}}}vOpOJ      ^j@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="276">@@@@@@@@@@@@}              ^paMapppaaap^           v@@@@@@@@</tspan>
+      <tspan x="15.0" y="287">@@@@@@@                     ^MM@@@MMaa                 @@@@@</tspan>
+      <tspan x="15.0" y="298">@@@@@                         J@J@@@^                  v@@@@</tspan>
+      <tspan x="15.0" y="309">@@@@                            aa@^                    J@@@</tspan>
+      <tspan x="15.0" y="320">@@@                              ^                       @@@</tspan>
+      <tspan x="15.0" y="331">@@@                                                      &gt;@@</tspan>
+      <tspan x="15.0" y="342">@@_                                                       @@</tspan>
+      <tspan x="15.0" y="353">@@                                                        @@</tspan>
+      <tspan x="15.0" y="364">@M                                                        M@</tspan>
+      <tspan x="15.0" y="375">@p                                        it-ahmai        @@</tspan>
+      <tspan x="15.0" y="386">@@                                                        ^@</tspan>
+      <tspan x="15.0" y="397">@@                                                         @</tspan>
+      <tspan x="15.0" y="408">@v                                                         @</tspan>
+      <tspan x="15.0" y="419">@|                                                         O</tspan>
+      <tspan x="15.0" y="430">@                                                _vOppO_^ _@</tspan>
+      <tspan x="15.0" y="441">@                                                ||jJpaOJj@@</tspan>
+      <tspan x="15.0" y="452">J ^_vOppOOv_^                                 ^;&gt;|vJOpOv|_@@</tspan>
+      <tspan x="15.0" y="463">@^|JOpaaMMaapO                               JJJpppOOOJj}_@@</tspan>
+      <tspan x="15.0" y="474">@^}vJOppppppOJ^   JOOpaapppppOJJJvj|}|}|jjvJOOOOJJJvJvjj}p@@</tspan>
+      <tspan x="15.0" y="485">@ &gt;jvJOOOOJJvv}|jJJJOaaappOOOOOOOJOOJJOpOJvvvvJvvvvvvvvj&gt;@@@</tspan>
+      <tspan x="15.0" y="496">@ &gt;|vvOJJJvvj|_|vJOJ_}|j|vJJJJvvvvjvvvvJJv}}}}||jvJOJJJ_v@@@</tspan>
+      <tspan x="15.0" y="507">@;;}jvvJJJJOpOv|vjj|_j&gt;^   ^&gt;}}}__&gt;&gt;__&gt;___&gt;_&gt;&gt;__}|j|||_;@@@@</tspan>
+      <tspan x="15.0" y="518">@p^_jvvjjjvvJJJJOJJJvJj}}_&gt;^    ^;&gt;;&gt;;;;;^^;&gt;&gt;&gt;;^^^^^^^a@@@@</tspan>
+      <tspan x="15.0" y="529">@@ &gt;|vJvjj||||j|}j|jjJ|jjvjvvv}&gt;     ^;;^            ;O@@@@@</tspan>
+      <tspan x="15.0" y="540">@@}^_jJJJJvj|}}_&gt;&gt;}j|j;;&gt;&gt;&gt;&gt;&gt;_;&gt;&gt;&gt;^               v@@@@@@@@@</tspan>
+      <tspan x="15.0" y="551">@@}^^;_}__}__&gt;;;^^^^;;;                           v@@@@@@@@@</tspan>
+      <tspan x="15.0" y="562">@@@ ^                                             v@@@@@@@@@</tspan>
+      <tspan x="15.0" y="573">@@@@^ @v                                          |@@@@@@@@@</tspan>
+      <tspan x="15.0" y="584">@@@@@@@v                                          |@@@@@@@@@</tspan>
+      <tspan x="15.0" y="595">@@@@@@@v                                          |@</tspan>
+      <tspan x="15.0" y="606">@@@@@@@&gt;</tspan>
+      </text>
+    </g>
+    <g id="frame14" class="frame" style="animation-name: fr14">
+      <text x="15.0" y="20" fill="#c9d1d9" font-size="9.5px">
+      <tspan x="15.0" y="23">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="34">@@@@@@@@@@@@@@@@@@@@@@@@@@@J         @@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="45">@@@@@@@@@@@@@@@@@@@@@@@@              J@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="56">@@@@@@@@@@@@@@@@@@@@@@@                  v@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="67">@@@@@@@@@@@@@@@@@@@@@@v                   ^@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="78">@@@@@@@@@@@@@@@@@@@@@@v   }vOpMMMM@@MM     &gt;@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="89">@@@@@@@@@@@@@@@@@@@@@@a  ;jJpaMM@@@@@@a|    @@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="100">@@@@@@@@@@@@@@@@@@@@@@@  ;jOaM@@@@@@@@apv   @@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="111">@@@@@@@@@@@@@@@@@@@@@@@  _jOaM@@@@@@@@MpO^ ^@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="122">@@@@@@@@@@@@@@@@@@@@@@@ ^&gt;;;;^_vM@@MO||vO| j@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="133">@@@@@@@@@@@@@@@@@@@@@vv ^;;;^^^^}ap;  _||v;@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="144">@@@@@@@@@@@@@@@@@@@@@v_ &gt;|j||jvvJMaJvjjJJJ^@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="155">@@@@@@@@@@@@@@@@@@@@@O| ;|OM@@Mpp@@aM@MMpJ_p@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="166">@@@@@@@@@@@@@@@@@@@@@@}^^}JM@@MOa@@MM@Mapv|@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="177">@@@@@@@@@@@@@@@@@@@@@@@} &gt;|JOOv_^;&gt;&gt;vaaOOJ@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="188">@@@@@@@@@@@@@@@@@@@@@@@@@;&gt;||}vJppOJvjjvJ@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="199">@@@@@@@@@@@@@@@@@@@@@@@@@&gt;&gt;_vJ|jOpO}}Jvj@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="210">@@@@@@@@@@@@@@@@@@@@@@@@@} ^&gt;jvj||||JO|j@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="221">@@@@@@@@@@@@@@@@@@@@@@@@@|   &gt;JpaMappv&gt;a@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="232">@@@@@@@@@@@@@@@@@@@@@@@@}&gt;&gt;    ;_|j|&gt;^_j@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="243">@@@@@@@@@@@@@@@@@@@@@@p  _j|^        ;v_ a@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="254">@@@@@@@@@@@@@@@@@@@@j    _JJv_^    ^_vJ&gt;   v@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="265">@@@@@@@@@@@@@@@M^         |OppOv}}}vOpJ       j@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="276">@@@@@@@@@@@@}              ^paMapppaaa^            v@@@@@@@</tspan>
+      <tspan x="15.0" y="287">@@@@@@@                     ^MM@@@MMaa                @@@@@</tspan>
+      <tspan x="15.0" y="298">@@@@@                         J@J@@@^                  v@@@</tspan>
+      <tspan x="15.0" y="309">@@@@                            aa@^                    @@@</tspan>
+      <tspan x="15.0" y="320">@@@                              ^                      @@@</tspan>
+      <tspan x="15.0" y="331">@@@                                                     &gt;@@</tspan>
+      <tspan x="15.0" y="342">@@_                                                      @@</tspan>
+      <tspan x="15.0" y="353">@@                                                       @@</tspan>
+      <tspan x="15.0" y="364">@M                                                       M@</tspan>
+      <tspan x="15.0" y="375">@p                                        it-amadi       j@</tspan>
+      <tspan x="15.0" y="386">@p                                                       ^@</tspan>
+      <tspan x="15.0" y="397">@@                                                        @</tspan>
+      <tspan x="15.0" y="408">@v                                                        @</tspan>
+      <tspan x="15.0" y="419">@|                                                        O</tspan>
+      <tspan x="15.0" y="430">@                                               ^_vOpOv_ _@</tspan>
+      <tspan x="15.0" y="441">@                                               _||jpapOj@@</tspan>
+      <tspan x="15.0" y="452">J ^_vOpppOv_^                                 ;&gt;}|vJpOJv_@@</tspan>
+      <tspan x="15.0" y="463">@^|JOpaaaMaapO                            vJJJJppppOOJvj_@@</tspan>
+      <tspan x="15.0" y="474">@^}vJOppppppOJ^      paapppppOJJJvj|}|||jjvOOOOJJJJvvjvjp@@</tspan>
+      <tspan x="15.0" y="485">@ &gt;jvJOOOOJJvv}|jJJOOaaappOOOOOOOJOOJJpJOvjvvvvvvvvvvvvj@@@</tspan>
+      <tspan x="15.0" y="496">@ &gt;|vvOJJJvvj|_|vJOJOa|j|vJJJJvvvvjvvvJOJ_}}}}|jvvJOJJv_@@@</tspan>
+      <tspan x="15.0" y="507">@ &gt;}jvvJJJJOpOv|vjj|_}&gt;^   ^&gt;}}}__&gt;&gt;___};;&gt;_&gt;&gt;_}||j||_&gt;;@@@</tspan>
+      <tspan x="15.0" y="518">@;;}jvvjjjvvJJJJOJJJvj&gt;}}_&gt;^    ^;&gt;;&gt;;;;^^^;&gt;&gt;;^^^^^^^^@@@@</tspan>
+      <tspan x="15.0" y="529">@p^_jvJvvj||||j|}j|jjJjjjvjvvv}&gt;     ^;             ;@@@@@@</tspan>
+      <tspan x="15.0" y="540">@@ &gt;|vJJJJvj|}}_&gt;&gt;}j|j|j&gt;&gt;&gt;&gt;&gt;_;&gt;&gt;&gt;^               v@@@@@@@@</tspan>
+      <tspan x="15.0" y="551">@@}^_jJJ}_}__&gt;;;^^^^;;;;                          v@@@@@@@@</tspan>
+      <tspan x="15.0" y="562">@@@ ^;_}}_                                        v@@@@@@@@</tspan>
+      <tspan x="15.0" y="573">@@@@^                                             |@@@@@@@@</tspan>
+      <tspan x="15.0" y="584">@@@@@@@vv                                         |@@@@@@@@</tspan>
+      <tspan x="15.0" y="595">@@@@@@@vv</tspan>
+      <tspan x="15.0" y="606">@@@@@@@&gt;&gt;</tspan>
+      </text>
+    </g>
+    <g id="frame15" class="frame" style="animation-name: fr15">
+      <text x="15.0" y="20" fill="#c9d1d9" font-size="9.5px">
+      <tspan x="15.0" y="23">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="34">@@@@@@@@@@@@@@@@@@@@@@@@@ @J         @@@@@@@@@</tspan>
+      <tspan x="15.0" y="45">@@@@@@@@@@@@@@@@@@@@@@@@              J@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="56">@@@@@@@@@@@@@@@@@@@@@@@                  v@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="67">@@@@@@@@@@@@@@@@@@@@@@v                   ^@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="78">@@@@@@@@@@@@@@@@@@@@@@v   }vOpMMMM@@M      &gt;@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="89">@@@@@@@@@@@@@@@@@@@@@@a  ;jJpaMM@@@@@MO|    @@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="100">@@@@@@@@@@@@@@@@@@@@@@@  ;jOaM@@@@@@@Mapv   @@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="111">@@@@@@@@@@@@@@@@@@@@@@@  _jOaM@@@@@@@MaaO^ ^@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="122">@@@@@@@@@@@@@@@@@@@@@@v ^&gt;;;;^_vM@@MO}|pO| j@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="133">@@@@@@@@@@@@@@@@@@@@@v_ ^;;;^^^^}ap; ^_vJv;@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="144">@@@@@@@@@@@@@@@@@@@@@O| &gt;|j||jvvJMaJvjjJ|J^@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="155">@@@@@@@@@@@@@@@@@@@@@@| ;|OM@@Mpp@@aM@MMJO_p@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="166">@@@@@@@@@@@@@@@@@@@@@@}^^}JM@@MOa@@MM@MapJ|@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="177">@@@@@@@@@@@@@@@@@@@@@@@} &gt;|JOOv_^;&gt;&gt;vpaOOJO@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="188">@@@@@@@@@@@@@@@@@@@@@@@@@;&gt;||}vJppOJv|jvJ@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="199">@@@@@@@@@@@@@@@@@@@@@@@@@&gt;&gt;_vJ|jOpO}}Ovj@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="210">@@@@@@@@@@@@@@@@@@@@@@@@@} ^&gt;jvj||||Jv|j@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="221">@@@@@@@@@@@@@@@@@@@@@@@@@|   &gt;JpaMapp_&gt;a@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="232">@@@@@@@@@@@@@@@@@@@@@@@@}&gt;&gt;    ;_|j|&gt; _j@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="243">@@@@@@@@@@@@@@@@@@@@@@p  _j|^        |v_ a@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="254">@@@@@@@@@@@@@@@@@@@@j    _JJv_^    ^_JJ&gt;   v@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="265">@@@@@@@@@@@@@@@M^         |OppOv}}}vOOJ      ^j@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="276">@@@@@@@@@@@@}              ^paMapppaap^           v@@@@@@@</tspan>
+      <tspan x="15.0" y="287">@@@@@@@@                    ^MM@@@MMa                @@@@@</tspan>
+      <tspan x="15.0" y="298">@@@@@                         J@J@@@^                 v@@@</tspan>
+      <tspan x="15.0" y="309">@@@@                            aa@^                   J@@</tspan>
+      <tspan x="15.0" y="320">@@@                              ^                      @@</tspan>
+      <tspan x="15.0" y="331">@@@                                                     @@</tspan>
+      <tspan x="15.0" y="342">@@_                                                     @@</tspan>
+      <tspan x="15.0" y="353">@@                                                      @@</tspan>
+      <tspan x="15.0" y="364">@M                                                      M@</tspan>
+      <tspan x="15.0" y="375">@M                                        itahmad       j@</tspan>
+      <tspan x="15.0" y="386">@p                                                      ^@</tspan>
+      <tspan x="15.0" y="397">@@                                                       @</tspan>
+      <tspan x="15.0" y="408">@v                                                       @</tspan>
+      <tspan x="15.0" y="419">@|                                                       O</tspan>
+      <tspan x="15.0" y="430">@                                               ^vOppv_^_@</tspan>
+      <tspan x="15.0" y="441">@                                               _|jJppOJ@@</tspan>
+      <tspan x="15.0" y="452">J ^_vOpppOv_^                                ^;&gt;}vJOpJv|@@</tspan>
+      <tspan x="15.0" y="463">@^|JOpaaaMaapO                           jvJJJJpppOOOvj}@@</tspan>
+      <tspan x="15.0" y="474">@^}vJOppppppOJ^       aapppppOJJJvj|}}||OJvOOOOJJJvJvvj}@@</tspan>
+      <tspan x="15.0" y="485">@^}vvJOOOOJJvv}|jJJOOpaappOOOOOOOJOOJOpJJvjvvJvvvvvvvv_v@@</tspan>
+      <tspan x="15.0" y="496">@ &gt;jvvOOJJvvj|_|vJOJOaaj|vJJJJvvvvjvvvJ}__}}}||jvJOJJ&gt;;@@@</tspan>
+      <tspan x="15.0" y="507">@ &gt;|vvOvJJJOpOv|vjj|_}|j   ^&gt;}}}__&gt;&gt;_&gt;_;;;&gt;_&gt;__}|j||^^a@@@</tspan>
+      <tspan x="15.0" y="518">@;;}jvvvJjvvJJJJOJJJvj&gt;^}_&gt;^    ^;&gt;;&gt;;;^^^^;&gt;&gt;;^^^^ ;@@@@@</tspan>
+      <tspan x="15.0" y="529">@p^_jvvvjj||||j|}j|jjJj}}vjvvv}&gt;     ;            @@@@@@@@</tspan>
+      <tspan x="15.0" y="540">@@ &gt;|vJJvj|j|}}_&gt;&gt;}j|j|jj&gt;&gt;&gt;&gt;_;&gt;&gt;&gt;^              v@@@@@@@@</tspan>
+      <tspan x="15.0" y="551">@@}^_jJJJJvj_&gt;;;^^^^;;;;&gt;                        v@@@@@@@@</tspan>
+      <tspan x="15.0" y="562">@@@ ^;__}_}__                                    |@@@@@@@@</tspan>
+      <tspan x="15.0" y="573">@@@@^                                            |@@@@@@@@</tspan>
+      <tspan x="15.0" y="584">@@@@@@@@v                                        |@@@@@@</tspan>
+      <tspan x="15.0" y="595">@@@@@@@@v</tspan>
+      <tspan x="15.0" y="606">@@@@@@@@&gt;</tspan>
+      </text>
+    </g>
+    <g id="frame16" class="frame" style="animation-name: fr16">
+      <text x="15.0" y="20" fill="#c9d1d9" font-size="9.5px">
+      <tspan x="15.0" y="23">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="34">@@@@@@@@@@@@@@@@@@@@@@@@@  J        @@@@@@@@</tspan>
+      <tspan x="15.0" y="45">@@@@@@@@@@@@@@@@@@@@@@@@              J@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="56">@@@@@@@@@@@@@@@@@@@@@@@                  v@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="67">@@@@@@@@@@@@@@@@@@@@@@v                   @@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="78">@@@@@@@@@@@@@@@@@@@@@@v  ;}vOpMMMM@@M     &gt;@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="89">@@@@@@@@@@@@@@@@@@@@@@a  ;jJpaMM@@@@@aO|   @@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="100">@@@@@@@@@@@@@@@@@@@@@@@  _jOaM@@@@@@@Mapv  @@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="111">@@@@@@@@@@@@@@@@@@@@@@@ ^_jOaM@@@@@@@MaaO^^@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="122">@@@@@@@@@@@@@@@@@@@@@@v ^&gt;;;;^_vM@@M|}MpO|j@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="133">@@@@@@@@@@@@@@@@@@@@@v_ ^;;;^^^^}ap; ^|vJv@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="144">@@@@@@@@@@@@@@@@@@@@@O| &gt;|j||jvvJMaJjjj||J@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="155">@@@@@@@@@@@@@@@@@@@@@@} ;|OM@@Mpp@@a@@MJJOp@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="166">@@@@@@@@@@@@@@@@@@@@@@@^^}JM@@MOa@@M@@MapJ@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="177">@@@@@@@@@@@@@@@@@@@@@@@} &gt;|JOOv_^;&gt;&gt;apaOpv@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="188">@@@@@@@@@@@@@@@@@@@@@@@@@;&gt;||}vJppOJj|jvJJ@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="199">@@@@@@@@@@@@@@@@@@@@@@@@@&gt;&gt;_vJ|jOpO}JOvj@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="210">@@@@@@@@@@@@@@@@@@@@@@@@@} ^&gt;jvj||||Ov|j@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="221">@@@@@@@@@@@@@@@@@@@@@@@@@|   &gt;JpaMapv_&gt;a@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="232">@@@@@@@@@@@@@@@@@@@@@@@@}&gt;&gt;    ;_|j|^ _j@@@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="243">@@@@@@@@@@@@@@@@@@@@@@p  _j|^       ;|v_ a@@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="254">@@@@@@@@@@@@@@@@@@@@j    _JJv_^    ^vJJ&gt;  v@@@@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="265">@@@@@@@@@@@@@@@M^         |OppOv}}}vpOJ      ^@@@@@@@@@@@</tspan>
+      <tspan x="15.0" y="276">@@@@@@@@@@@@}              ^paMapppaap^           @@@@@@@</tspan>
+      <tspan x="15.0" y="287">@@@@@@@@                    ^MM@@@MMa                @@@@</tspan>
+      <tspan x="15.0" y="298">@@@@@@                        J@J@@@                 v@@@</tspan>
+      <tspan x="15.0" y="309">@@@@                            aa@^                  J@@</tspan>
+      <tspan x="15.0" y="320">@@@                              ^                     @@</tspan>
+      <tspan x="15.0" y="331">@@@                                                    &gt;@</tspan>
+      <tspan x="15.0" y="342">@@_                                                     @</tspan>
+      <tspan x="15.0" y="353">@@                                                      @</tspan>
+      <tspan x="15.0" y="364">@@                                                      @</tspan>
+      <tspan x="15.0" y="375">@M                                        t-ahadi       @</tspan>
+      <tspan x="15.0" y="386">@p                                                      @</tspan>
+      <tspan x="15.0" y="397">@@                                                      @</tspan>
+      <tspan x="15.0" y="408">@v                                                      @</tspan>
+      <tspan x="15.0" y="419">@|                                                      O</tspan>
+      <tspan x="15.0" y="430">@                                              ^_vppO_^ @</tspan>
+      <tspan x="15.0" y="441">@                                              _||JpaOJj@</tspan>
+      <tspan x="15.0" y="452">@ ^_vvOppOv_^                                ^&gt;}|vOpOv|_@</tspan>
+      <tspan x="15.0" y="463">J ^JOOpaaMaapO                          jjJJJJppppOOJj}p@</tspan>
+      <tspan x="15.0" y="474">@^|JOOOpppppOJ^        apppppOJJJvj||}|JOJOOOOJJJJJvjj&gt;@@</tspan>
+      <tspan x="15.0" y="485">@^}vJJOOOOJJvv}|jJJOOpaappOOOOOOOJOOJOpOJvvvvJvvvvvJJ_v@@</tspan>
+      <tspan x="15.0" y="496">@ &gt;jvvJOOJvvj|_|vJOJOaaa|vJJJJvvvvjvvv_}__}}}|jvvJ||_;@@@</tspan>
+      <tspan x="15.0" y="507">@ &gt;|vvvOJJJOpOv|vjj|_}|j|  ^&gt;}}}__&gt;&gt;_&gt;;;;;_&gt;&gt;_}||^^^^a@@@</tspan>
+      <tspan x="15.0" y="518">@;;}jjvvJJJOJJJJOJJJvj&gt;^ _&gt;^    ^;&gt;;;;;^^^;&gt;&gt;&gt;^^   ;O@@@@</tspan>
+      <tspan x="15.0" y="529">@p^_jjvvjjvvJ|j|}j|jjJj}}_jvvv}&gt;    ^            v@@@@@@@</tspan>
+      <tspan x="15.0" y="540">@@ &gt;||vJvj||||}_&gt;&gt;}j|j|jjv&gt;&gt;&gt;_;&gt;&gt;&gt;^              v@@@@@@@</tspan>
+      <tspan x="15.0" y="551">@@}^__jJJJvj|}};^^^^;;;;&gt;&gt;                       v@@@@@@@</tspan>
+      <tspan x="15.0" y="562">@@} ^^;_}_}__&gt;;                                  |@@@@@@@</tspan>
+      <tspan x="15.0" y="573">@@@ ^^                                           |@@@@@@@</tspan>
+      <tspan x="15.0" y="584">@@@@^^@@v                                        |@@</tspan>
+      <tspan x="15.0" y="595">@@@@@@@@v</tspan>
+      <tspan x="15.0" y="606">@@@@@@@@&gt;</tspan>
+      </text>
+    </g>
+</g>
 
 <!-- Text Content Section -->
 <text x="380" y="50" fill="#c9d1d9" font-size="15px">
