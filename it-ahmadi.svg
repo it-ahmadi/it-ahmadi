@@ -14,9 +14,39 @@ size-adjust: 109%;
 .delColor {fill: #f85149;}
 .cc {fill: #616e7f;}
 text, tspan {white-space: pre;}
+
+/* Waving hand animation (CSS only, works in GitHub README images) */
+#arm-raise {
+  animation: arm-raise 7s ease-in-out infinite;
+}
+#hand-wave {
+  transform-box: view-box;
+  transform-origin: 327.7px 366px;
+  animation: hand-wave 7s ease-in-out infinite;
+}
+@keyframes arm-raise {
+  0%, 10%   { transform: translateY(99px); }
+  28%, 74%  { transform: translateY(0px); }
+  90%, 100% { transform: translateY(99px); }
+}
+@keyframes hand-wave {
+  0%, 28%   { transform: rotate(0deg); }
+  34%       { transform: rotate(-14deg); }
+  40%       { transform: rotate(14deg); }
+  46%       { transform: rotate(-14deg); }
+  52%       { transform: rotate(14deg); }
+  58%       { transform: rotate(-14deg); }
+  64%       { transform: rotate(14deg); }
+  72%, 100% { transform: rotate(0deg); }
+}
 </style>
 <rect width="975px" height="620px" x="5" y="5" fill="#161b22" rx="15"/>
 
+<defs>
+  <clipPath id="arm-clip">
+    <rect x="0" y="0" width="380" height="434"/>
+  </clipPath>
+</defs>
 <!-- ASCII Art Section -->
 <text x="15" y="20" fill="#c9d1d9" class="ascii" font-size="9.5px">
 <tspan x="15" y="23">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
@@ -74,6 +104,32 @@ text, tspan {white-space: pre;}
 <tspan x="15" y="595">@@@@@@@@>                                           |@@@@@@@@@@</tspan>
 <tspan x="15" y="606">@@@@@@@@>                                           |@@@@@@@@@@</tspan>
 </text>
+
+<!-- Waving hand animation -->
+<g clip-path="url(#arm-clip)">
+  <g id="arm-raise">
+    <g id="hand-wave">
+      <text x="299.37" y="287" fill="#79c0ff" font-size="9.5px">
+        <tspan x="310.72" y="287">_  _  _</tspan>
+        <tspan x="305.05" y="298">| || || |</tspan>
+        <tspan x="305.05" y="309">| || || |</tspan>
+        <tspan x="305.05" y="320">| || || |</tspan>
+        <tspan x="305.05" y="331">|_||_||_|</tspan>
+        <tspan x="305.05" y="342">|       |</tspan>
+        <tspan x="305.05" y="353">|       |</tspan>
+        <tspan x="310.72" y="364">\     /</tspan>
+      </text>
+    </g>
+    <text x="299.37" y="375" fill="#79c0ff" font-size="9.5px">
+      <tspan x="316.4" y="375">|   |</tspan>
+      <tspan x="316.4" y="386">|   |</tspan>
+      <tspan x="316.4" y="397">|   |</tspan>
+      <tspan x="316.4" y="408">|   |</tspan>
+      <tspan x="316.4" y="419">|   |</tspan>
+      <tspan x="316.4" y="430">|   |</tspan>
+    </text>
+  </g>
+</g>
 
 <!-- Text Content Section -->
 <text x="380" y="50" fill="#c9d1d9" font-size="15px">
