@@ -15,39 +15,21 @@ size-adjust: 109%;
 .cc {fill: #616e7f;}
 text, tspan {white-space: pre;}
 
-/* Waving hand animation (CSS only, works in GitHub README images) */
-#arm-raise {
-  animation: arm-raise 7s ease-in-out infinite;
+/* 3D-like rotation of the whole ASCII portrait (character + background) */
+#portrait-3d {
+  overflow: visible;
+  transform-origin: 195px 315px;
+  animation: portrait-turn 5s ease-in-out infinite alternate;
 }
-#hand-wave {
-  transform-box: view-box;
-  transform-origin: 327.7px 366px;
-  animation: hand-wave 7s ease-in-out infinite;
-}
-@keyframes arm-raise {
-  0%, 10%   { transform: translateY(99px); }
-  28%, 74%  { transform: translateY(0px); }
-  90%, 100% { transform: translateY(99px); }
-}
-@keyframes hand-wave {
-  0%, 28%   { transform: rotate(0deg); }
-  34%       { transform: rotate(-14deg); }
-  40%       { transform: rotate(14deg); }
-  46%       { transform: rotate(-14deg); }
-  52%       { transform: rotate(14deg); }
-  58%       { transform: rotate(-14deg); }
-  64%       { transform: rotate(14deg); }
-  72%, 100% { transform: rotate(0deg); }
+@keyframes portrait-turn {
+  from { transform: perspective(1200px) rotateY(-24deg); }
+  to   { transform: perspective(1200px) rotateY(24deg); }
 }
 </style>
 <rect width="975px" height="620px" x="5" y="5" fill="#161b22" rx="15"/>
 
-<defs>
-  <clipPath id="arm-clip">
-    <rect x="0" y="0" width="380" height="434"/>
-  </clipPath>
-</defs>
-<!-- ASCII Art Section -->
+<!-- ASCII Art Section (3D rotating portrait) -->
+<svg id="portrait-3d" x="0" y="0" width="380" height="620" viewBox="0 0 380 620" overflow="visible">
 <text x="15" y="20" fill="#c9d1d9" class="ascii" font-size="9.5px">
 <tspan x="15" y="23">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
 <tspan x="15" y="34">@@@@@@@@@@@@@@@@@@@@@@@@@@@J           J@@@@@@@@@@@@@@@@@@@@@@@</tspan>
@@ -104,32 +86,7 @@ text, tspan {white-space: pre;}
 <tspan x="15" y="595">@@@@@@@@>                                           |@@@@@@@@@@</tspan>
 <tspan x="15" y="606">@@@@@@@@>                                           |@@@@@@@@@@</tspan>
 </text>
-
-<!-- Waving hand animation -->
-<g clip-path="url(#arm-clip)">
-  <g id="arm-raise">
-    <g id="hand-wave">
-      <text x="299.37" y="287" fill="#79c0ff" font-size="9.5px">
-        <tspan x="310.72" y="287">_  _  _</tspan>
-        <tspan x="305.05" y="298">| || || |</tspan>
-        <tspan x="305.05" y="309">| || || |</tspan>
-        <tspan x="305.05" y="320">| || || |</tspan>
-        <tspan x="305.05" y="331">|_||_||_|</tspan>
-        <tspan x="305.05" y="342">|       |</tspan>
-        <tspan x="305.05" y="353">|       |</tspan>
-        <tspan x="310.72" y="364">\     /</tspan>
-      </text>
-    </g>
-    <text x="299.37" y="375" fill="#79c0ff" font-size="9.5px">
-      <tspan x="316.4" y="375">|   |</tspan>
-      <tspan x="316.4" y="386">|   |</tspan>
-      <tspan x="316.4" y="397">|   |</tspan>
-      <tspan x="316.4" y="408">|   |</tspan>
-      <tspan x="316.4" y="419">|   |</tspan>
-      <tspan x="316.4" y="430">|   |</tspan>
-    </text>
-  </g>
-</g>
+</svg>
 
 <!-- Text Content Section -->
 <text x="380" y="50" fill="#c9d1d9" font-size="15px">
@@ -138,7 +95,7 @@ text, tspan {white-space: pre;}
   <tspan x="380" y="25" fill="#79c0ff" font-weight="bold">it-ahmadi</tspan><tspan fill="#2d333b"> ———————————————————</tspan>
   <tspan x="380" y="45" fill="#8b949e">· </tspan><tspan fill="#e3b341">Role</tspan><tspan fill="#8b949e">: ........... </tspan><tspan fill="#a5d6ff">Software Engineer, Team Lead</tspan>
   <tspan x="380" y="65" fill="#8b949e">· </tspan><tspan fill="#e3b341">Domains</tspan><tspan fill="#8b949e">: ........ </tspan><tspan fill="#a5d6ff">Mobile, AI, Backend</tspan>
-  <tspan x="380" y="85" fill="#8b949e">· </tspan><tspan fill="#e3b341">Exp</tspan><tspan fill="#8b949e">: ............ </tspan><tspan id="exp-timer" fill="#a5d6ff">+9y 8m 15d</tspan>
+  <tspan x="380" y="85" fill="#8b949e">· </tspan><tspan fill="#e3b341">Exp</tspan><tspan fill="#8b949e">: ............ </tspan><tspan id="exp-timer" fill="#a5d6ff">+9y 8m 14d</tspan>
 
   <!-- Tech Stack -->
   <tspan x="380" y="118" fill="#56d364" font-weight="bold">- Tech Stack</tspan><tspan fill="#2d333b"> ———————————————</tspan>
